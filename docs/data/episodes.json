@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-03T13:08:24.775365Z",
+  "generated_at": "2026-12-03T22:01:38.931274Z",
   "lookback_days": 7,
-  "episode_count": 82,
+  "episode_count": 83,
   "episodes": [
     {
       "id": "49091eb6aabf50b1",
@@ -137,6 +137,21 @@
       "show_image_url": "https://media.npr.org/assets/img/2022/09/23/popculture-happyhour_tile_npr-network-01_sq-8f7dd7b8b06bf1f4d5c063f3752b7b60979624b4.jpg?s=1400&c=66&f=jpg",
       "description": "It’s been an unprecedented year for arguing about “fake” music, and it’s not just AI. From bot-powered ticket sales at Harry Styles concerts to an endless wave of complaints against nepo babies like...",
       "description_full": "It’s been an unprecedented year for arguing about “fake” music, and it’s not just AI. From bot-powered ticket sales at Harry Styles concerts to an endless wave of complaints against nepo babies like Gracie Abrams, 2026 feels like a turning point in the timeless debate about authenticity in music. Today we’re bringing you an episode of NPR’s All Songs Considered, where host Robin Hilton talks to NPR Music’s Ann Powers and Isabella Gomez Sarmiento to break down how we’ve reached this point, what it means, and where we go from here.If you want more music deep dives from this year, check out these episodes:Phoebe Bridgers' gorgeous ‘Lost Weekend' juggles grief and joyOlivia Rodrigo seems pretty sad, but does she still generate bangers?Connect with Pop Culture Happy Hour:Letterboxd / FacebookOur weekly newsletterSupport public media with NPR+ and enjoy perks for over 25 podcasts like this one. This show’s perks include bonus episodes and sponsor-free listening. Learn more at plus.npr.org.See pcm.adswizz.com for information about our collection and use of personal data for sponsorship and to manage your podcast sponsorship preferences.NPR Privacy Policy"
+    },
+    {
+      "id": "e3b045128254d0fe",
+      "title": "The brouhaha over BAAJA",
+      "show_name": "The NPR Politics Podcast",
+      "network": "NPR",
+      "category": "Politics",
+      "published_at": "2026-12-03T20:58:56Z",
+      "score": 6,
+      "link": "https://www.npr.org/2026/12/03/nx-s1-6063480/the-brouhaha-over-baaja",
+      "audio_url": "https://prfx.byspotify.com/e/play.podtrac.com/npr-510310/npr.simplecastaudio.com/81c2d960-75d6-4dba-9f07-0bfade0db7ce/episodes/2774fca1-d32a-4a12-92bf-fae5035a1c3c/audio/128/default.mp3?awCollectionId=81c2d960-75d6-4dba-9f07-0bfade0db7ce&awEpisodeId=2774fca1-d32a-4a12-92bf-fae5035a1c3c&feed=iDPaKWvZ&t=podcast&e=nx-s1-6063480&p=510310&d=992&size=15880403",
+      "audio_type": "audio/mpeg",
+      "show_image_url": "https://media.npr.org/assets/img/2024/01/11/podcast-politics_2023_update1_sq-eaabdbd6adb312e163cb96909efd902cc2e9e004.jpg?s=1400&c=66&f=jpg",
+      "description": "President Trump signed the Bipartisan American Affordability and Jobs Act, or BAAJA, today. It's being hailed by supporters as a massive effort to make it easier for energy projects to be built. But...",
+      "description_full": "President Trump signed the Bipartisan American Affordability and Jobs Act, or BAAJA, today. It's being hailed by supporters as a massive effort to make it easier for energy projects to be built. But critics say the environmental impacts of the bill will do more harm than good. We unpack what the law will do, and how it got through Congress.This episode: voting correspondent Miles Parks, congressional reporter Sam Gringlas, and climate reporter Julia Simon.This podcast was produced and edited by Casey Morell and Bria Suggs.Our executive producer is Muthoni Muturi.Support public media with NPR+ and enjoy perks for over 25 podcasts like this one. This show’s perks include bonus episodes and sponsor-free listening. Learn more at plus.npr.org.See pcm.adswizz.com for information about our collection and use of personal data for sponsorship and to manage your podcast sponsorship preferences.NPR Privacy Policy"
     },
     {
       "id": "9fa8955f833de8f8",
@@ -334,21 +349,6 @@
       "description_full": "The most important word in politics right now is affordability. It was a winning issue in the midterms for Democrats, and one of the reasons why people across Europe are out in the streets protesting: Food, housing, and energy are getting more expensive by the day. During the height of the pandemic, we talked a lot about inflation with Isabella Weber, and her on what governments can do to make life more affordable has evolved into a book called Anti-Fascist Economics: In Defense of Affordability, Dignity, and Democracy. It is part-history, part-manifesto, and it maps out why things got so expensive and what can be done to get prices down. Today, we speak to Weber about why CPI, in her opinion, is a misleading measure, why fridges got cheaper but groceries got pricier, rebuilding state capacity, strategies for price controls, China's strategic pork reserve, and her new book. Read more:UK Energy Bills Rise 26% as War Fuels Cost-of-Living SqueezeCrop Trader’s Amazon Barges Swap Diesel for Biofuel to Cut Costs Only http://Bloomberg.com subscribers can get the Odd Lots newsletter in their inbox each week, plus unlimited access to the site and app. Subscribe at  bloomberg.com/subscriptions/oddlots Subscribe to the Odd Lots NewsletterJoin the conversation: discord.gg/oddlotsSee omnystudio.com/listener for privacy information."
     },
     {
-      "id": "5a73edef34b9b787",
-      "title": "How Democrats could shift AI policy | Machine Gods",
-      "show_name": "The NPR Politics Podcast",
-      "network": "NPR",
-      "category": "Politics",
-      "published_at": "2026-11-26T17:00:00Z",
-      "score": 4,
-      "link": "https://feeds.npr.org/510310/podcast.xml",
-      "audio_url": "https://prfx.byspotify.com/e/play.podtrac.com/npr-510310/npr.simplecastaudio.com/81c2d960-75d6-4dba-9f07-0bfade0db7ce/episodes/3dd0b1d4-50e7-409f-aae6-8eab8f008e79/audio/128/default.mp3?awCollectionId=81c2d960-75d6-4dba-9f07-0bfade0db7ce&awEpisodeId=3dd0b1d4-50e7-409f-aae6-8eab8f008e79&feed=iDPaKWvZ&t=podcast&e=nx-s1-6045642&p=510310&d=1791&size=28664102",
-      "audio_type": "audio/mpeg",
-      "show_image_url": "https://media.npr.org/assets/img/2024/01/11/podcast-politics_2023_update1_sq-eaabdbd6adb312e163cb96909efd902cc2e9e004.jpg?s=1400&c=66&f=jpg",
-      "description": "Did a big tech backlash swing the midterms? And how are Democrats going to govern AI? Tech journalists Kevin Roose and Casey Newton tackle those questions in this episode of Machine Gods, the latest...",
-      "description_full": "Did a big tech backlash swing the midterms? And how are Democrats going to govern AI? Tech journalists Kevin Roose and Casey Newton tackle those questions in this episode of Machine Gods, the latest podcast from NPR. Twice a week, Kevin and Casey bring you news, analysis, and interviews with the people who are building the AI future. They call it 'the official podcast of the singularity' -- that hypothetical tipping point when AI outpaces our own human intelligence. Whether you believe in that future or not, Kevin and Casey will help you understand the people trying to build it and how their technology works. Watch or listen to Machine Gods on YouTube, Apple, Spotify, or wherever you get podcasts. We're back with a new episode of the NPR Politics Podcast on Monday. Support public media with NPR+ and enjoy perks for over 25 podcasts like this one. This show’s perks include bonus episodes and sponsor-free listening. Learn more at plus.npr.org.See pcm.adswizz.com for information about our collection and use of personal data for sponsorship and to manage your podcast sponsorship preferences.NPR Privacy Policy"
-    },
-    {
       "id": "5d5dd5fc7a8054be",
       "title": "El Niño: Is It Really the Biggest, Baddest Ever??",
       "show_name": "Science Vs",
@@ -499,7 +499,7 @@
       "description_full": "Today we're bringing you an episode from our friends at Short Wave on the economic toll this year's El Niño could have. Peru's anchovy industry, the largest single-species fishery in the world, is being rocked by the ongoing El Niño . It's not the first time the fishery has been impacted by the natural weather phenomenon — El Niño gets its name from Peruvian fishermen. And it's a stark reminder of the reverberating economic consequences of El Niño events, which can cost the global economy trillions of dollars.Your Next Listen –Insurance in the time of climate change  –Over 2,000 episodes in our archive on the NPR AppConnect with The Indicator from Planet Money–The Indicator newsletter — a weekly roundup of news, ideas and staff picks. –Instagram, TikTok and YouTube –Find the Planet Money book –Find the Planet Money game, Sell Me A Sasquatch, and other merch at the NPR Shop!Support public media by subscribing to NPR+ and enjoy perks for over 25 podcasts like this one. This show’s perks include sponsor-free listening. Learn more at plus.npr.org. See pcm.adswizz.com for information about our collection and use of personal data for sponsorship and to manage your podcast sponsorship preferences.NPR Privacy Policy"
     },
     {
-      "id": "a07a94f7058a616b",
+      "id": "a3a5d4f1d16f9f9a",
       "title": "Canada wants the old America back",
       "show_name": "The Indicator from Planet Money",
       "network": "NPR",
@@ -507,7 +507,7 @@
       "published_at": "2026-12-03T08:00:01Z",
       "score": 2,
       "link": "https://www.npr.org/2026/12/03/nx-s1-6058254/canada-wants-the-old-america-back",
-      "audio_url": "https://prfx.byspotify.com/e/play.podtrac.com/npr-510325/npr.simplecastaudio.com/0a4e8d3b-fe23-4948-9e39-20fcf16f9331/episodes/557f3d34-b3a3-4a35-8958-b36123162143/audio/128/default.mp3?awCollectionId=0a4e8d3b-fe23-4948-9e39-20fcf16f9331&awEpisodeId=557f3d34-b3a3-4a35-8958-b36123162143&feed=IFy3imsg&t=podcast&e=nx-s1-6058254&p=510325&d=590&size=9453048",
+      "audio_url": "https://prfx.byspotify.com/e/play.podtrac.com/npr-510325/npr.simplecastaudio.com/0a4e8d3b-fe23-4948-9e39-20fcf16f9331/episodes/3063067d-6999-4f3c-bad0-b9d8420b3d44/audio/128/default.mp3?awCollectionId=0a4e8d3b-fe23-4948-9e39-20fcf16f9331&awEpisodeId=3063067d-6999-4f3c-bad0-b9d8420b3d44&feed=IFy3imsg&t=podcast&e=nx-s1-6058254&p=510325&d=590&size=9453048",
       "audio_type": "audio/mpeg",
       "show_image_url": "https://media.npr.org/assets/img/2024/03/25/the-indicator_2024_sq-121249a297878ab2327b321c997ab870300ec659.jpg?s=1400&c=66&f=jpg",
       "description": "The U.S. and Canada’s economies used to be locked arm-in-arm. Now, the relationship is on the rocks. Is America the “unreliable boyfriend” to Canada’s “girl next door?” Chrystia Freeland thinks so....",
@@ -662,6 +662,21 @@
       "show_image_url": "https://image.simplecastcdn.com/images/4105a47a-42e5-4ccc-887a-832af7989986/23965394-f5e4-4fdb-b150-639f4910353e/3000x3000/nyt-hf-album-art-3000-2.jpg?aid=rss_feed",
       "description": "Terence Tao is one of the world’s leading mathematicians, and is watching — along with the rest of us — as artificial intelligence transforms his field. He joins Max this week to explain what he’s...",
       "description_full": "Terence Tao is one of the world’s leading mathematicians, and is watching — along with the rest of us — as artificial intelligence transforms his field. He joins Max this week to explain what he’s been seeing.\n\nAn interview with the mathematician Terence Tao, a Fields Medal winner who is thinking about how the latest models are changing his field."
+    },
+    {
+      "id": "7d1f2919ca4cede6",
+      "title": "Paul McCartney",
+      "show_name": "Fresh Air",
+      "network": "NPR",
+      "category": "Art",
+      "published_at": "2026-12-03T18:55:18Z",
+      "score": 1,
+      "link": "https://www.npr.org/2026/12/03/nx-s1-6063557/paul-mccartney",
+      "audio_url": "https://prfx.byspotify.com/e/play.podtrac.com/npr-381444908/npr.simplecastaudio.com/49850946-31c1-4953-8129-0d718420c400/episodes/fce311f7-72aa-4097-a507-916fb2b16119/audio/128/default.mp3?awCollectionId=49850946-31c1-4953-8129-0d718420c400&awEpisodeId=fce311f7-72aa-4097-a507-916fb2b16119&feed=jBsBZBHh&t=podcast&e=nx-s1-6063557&p=381444908&d=2806&size=44908108",
+      "audio_type": "audio/mpeg",
+      "show_image_url": "https://media.npr.org/assets/img/2022/09/23/fresh-air_tile_npr-network-01_sq-9b42f217746df08ce5a26c500024dd979ff94178.jpg?s=1400&c=66&f=jpg",
+      "description": "Recorded from a live event in New York City, McCartney spoke with Terry Gross about his childhood in postwar Liverpool, songs that came to him in dreams, and living on a farm after the Beatles...",
+      "description_full": "Recorded from a live event in New York City, McCartney spoke with Terry Gross about his childhood in postwar Liverpool, songs that came to him in dreams, and living on a farm after the Beatles break-up. This conversation was a special event celebrating Terry Gross’s 50 years with Fresh Air, made possible through the generous support of Signature Sponsor Capital One and Gold Sponsor BritBox.Subscribe to our free weekly newsletter Follow us on Instagram Subscribe to our YouTube channel Check out the Fresh Air ArchivesSee pcm.adswizz.com for information about our collection and use of personal data for sponsorship and to manage your podcast sponsorship preferences.NPR Privacy Policy"
     },
     {
       "id": "4e6e0a118fc1d40b",
