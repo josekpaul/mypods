@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-05T04:09:53.470328Z",
+  "generated_at": "2026-12-05T19:07:28.564886Z",
   "lookback_days": 7,
-  "episode_count": 88,
+  "episode_count": 89,
   "episodes": [
     {
       "id": "10829fd2cd0b7ff1",
@@ -92,6 +92,21 @@
       "show_image_url": "https://audioboom.com/i/43772354.jpg",
       "description": "The vice president made an unannounced trip to Palm Beach Sunday for a rare round of golf with Trump. That set Bill’s political radar off, in part because the golfer-in-chief has ridiculed Vance’s...",
       "description_full": "The vice president made an unannounced trip to Palm Beach Sunday for a rare round of golf with Trump. That set Bill’s political radar off, in part because the golfer-in-chief has ridiculed Vance’s putting game. Was this a meeting about Iran? Could Vance be planning to resign? Tim and Bill engage in some Kremlinology. Speaking of Russia, Kushner shows again how adept he is at using Putin’s talking points. Plus: the administration is suddenly re-celebrating its destruction of USAID, the right is splitting over China, Democrats have got to stop talking about the party’s brand, Thune’s self-pity is pathetic, and the next Congress will have a new Lauren Boebert—and this one is particularly fixated on Tim.Bill Kristol joins Tim Miller.show notes:\nBill in Monday's \"Morning Shots\"\nSarah and Bill on “Bulwark on Sunday”\nBill’s conversation with Aaron Friedberg\nLauren’s interview with Van Hollen\nNixon in ‘62 telling reporters, “You don’t have Nixon to kick around anymore.”\nThe WSJ on the administration’s crackdown on white-collar immigrants\nFollow “Reporter and the Spy” on Apple Podcasts, on Spotify, on YouTube, orwherever you get your podcasts\n\nThe Bulwark store\nClosing Song: MJ Lenderman - “She’s Leaving You”\nAdditional $5 off at https://auraframes.com/pdp/THEBULWARK. Promo CodeTHEBULWARK"
+    },
+    {
+      "id": "0db394726190a08f",
+      "title": "Best Of: Inside the U.S. Treasury / Cookbook author Carla Lalli",
+      "show_name": "Fresh Air",
+      "network": "NPR",
+      "category": "Art",
+      "published_at": "2026-12-05T05:05:00Z",
+      "score": 7,
+      "link": "https://www.npr.org/2026/12/05/nx-s1-6064083/best-of-inside-the-u-s-treasury-cookbook-author-carla-lalli",
+      "audio_url": "https://prfx.byspotify.com/e/play.podtrac.com/npr-381444908/npr.simplecastaudio.com/49850946-31c1-4953-8129-0d718420c400/episodes/519a2de7-4a1d-48a6-8096-8b80fb93ce84/audio/128/default.mp3?awCollectionId=49850946-31c1-4953-8129-0d718420c400&awEpisodeId=519a2de7-4a1d-48a6-8096-8b80fb93ce84&feed=jBsBZBHh&t=podcast&e=nx-s1-6064083&p=381444908&d=2903&size=46452468",
+      "audio_type": "audio/mpeg",
+      "show_image_url": "https://media.npr.org/assets/img/2022/09/23/fresh-air_tile_npr-network-01_sq-9b42f217746df08ce5a26c500024dd979ff94178.jpg?s=1400&c=66&f=jpg",
+      "description": "New Yorker staff writer Jason Zengerle talks about Treasury Secretary Scott Bessent’s political evolution, and his influence over the president's economic agenda. Bessent made his fortune working for...",
+      "description_full": "New Yorker staff writer Jason Zengerle talks about Treasury Secretary Scott Bessent’s political evolution, and his influence over the president's economic agenda. Bessent made his fortune working for billionaire George Soros. Now he's tasked with steering the American economy under Donald Trump. We also hear from chef and cookbook author Carla Lalli. She spent years working in some of New York's most demanding restaurant kitchens before becoming a star at Bon Appétit. After 24 years of marriage, she faced something that experience couldn't prepare her for: \"There's no guideline for menu planning on what to eat when you have to tell your kids you're getting separated,\" she says. Her new cookbook, Food is a Feeling, explores rebuilding her relationship to cooking in a new chapter of life. Also, Maureen Corrigan reviews Gary Shteyngart’s new collection of essays, The Sensualist. Subscribe to our free weekly newsletter Follow us on Instagram Subscribe to our YouTube channel Check out the Fresh Air ArchivesSee pcm.adswizz.com for information about our collection and use of personal data for sponsorship and to manage your podcast sponsorship preferences.NPR Privacy Policy"
     },
     {
       "id": "0761953b31a59a2d",
@@ -454,34 +469,19 @@
       "description_full": "Recently, we’ve been listening to NPR’s newest podcast, Your Turn. Hosted by health correspondent Allison Aubrey, each episode is designed to help you navigate the twists and turns of midlife – with practical, evidence-backed ideas for everything from maintaining your memory to managing burnout.In this episode, the science that powers your dreams. What is your unconscious telling you… and why?Interested in more health and wellness? Email us your question at shortwave@npr.org.Support public media with NPR+ and enjoy perks for over 25 podcasts like this one. This show’s perks include sponsor-free listening. Learn more at plus.npr.org. See pcm.adswizz.com for information about our collection and use of personal data for sponsorship and to manage your podcast sponsorship preferences.NPR Privacy Policy"
     },
     {
-      "id": "9c65fac672d3c6e1",
-      "title": "Best Of: Filmmaker Ava DuVernay / Jefferson Airplane guitarist Jorma Kaukonen",
-      "show_name": "Fresh Air",
+      "id": "15ccbe702ed7a8e9",
+      "title": "Superintelligence predictions + test-driving personal AI agents  | Machine Gods",
+      "show_name": "Short Wave",
       "network": "NPR",
-      "category": "Art",
-      "published_at": "2026-11-28T10:04:59Z",
-      "score": 3,
-      "link": "https://www.npr.org/2026/11/28/nx-s1-6053002/best-of-filmmaker-ava-duvernay-jefferson-airplane-guitarist-jorma-kaukonen",
-      "audio_url": "https://prfx.byspotify.com/e/play.podtrac.com/npr-381444908/npr.simplecastaudio.com/49850946-31c1-4953-8129-0d718420c400/episodes/8e31c339-ae37-4c3f-b9c4-5eaf17945abb/audio/128/default.mp3?awCollectionId=49850946-31c1-4953-8129-0d718420c400&awEpisodeId=8e31c339-ae37-4c3f-b9c4-5eaf17945abb&feed=jBsBZBHh&t=podcast&e=nx-s1-6053002&p=381444908&d=2902&size=46436167",
+      "category": "Science",
+      "published_at": "2026-12-05T08:00:00Z",
+      "score": 2,
+      "link": "https://www.npr.org/2026/12/05/nx-s1-6060490/superintelligence-predictions-test-driving-personal-ai-agents-machine-gods",
+      "audio_url": "https://prfx.byspotify.com/e/play.podtrac.com/npr-510351/npr.simplecastaudio.com/72da6803-9aa4-4e2e-a973-3bc436f0e9fa/episodes/1d3dbf43-5d13-41a2-a27f-62471b119413/audio/128/default.mp3?awCollectionId=72da6803-9aa4-4e2e-a973-3bc436f0e9fa&awEpisodeId=1d3dbf43-5d13-41a2-a27f-62471b119413&feed=F0qJcgXZ&t=podcast&e=nx-s1-6060490&p=510351&d=2793&size=44703704",
       "audio_type": "audio/mpeg",
-      "show_image_url": "https://media.npr.org/assets/img/2022/09/23/fresh-air_tile_npr-network-01_sq-9b42f217746df08ce5a26c500024dd979ff94178.jpg?s=1400&c=66&f=jpg",
-      "description": "Filmmaker Ava DuVernay’s new documentary examines the history of the 14th Amendment and the ongoing struggle over birthright citizenship and equal rights in America. DuVernay spoke with Tonya Mosley...",
-      "description_full": "Filmmaker Ava DuVernay’s new documentary examines the history of the 14th Amendment and the ongoing struggle over birthright citizenship and equal rights in America. DuVernay spoke with Tonya Mosley about the current attack on the 14th and how we can learn from our past. Also, we hear from guitarist and founding member of Jefferson Airplane, Jorma Kaukonen. The band helped define the sound of 1960’s psychedelic rock. But while the band was the soundtrack to many acid trips, Jorma was not a huge fan of LSD, especially while he was playing. “There were some people I know that could play on psychedelics,\" he tells Sam Briger. \"But I was not one of them and having my hand turned into a large rat or a spider was not really inspiring.” Subscribe to our free weekly newsletter Follow us on Instagram Subscribe to our YouTube channel Check out the Fresh Air ArchivesSee pcm.adswizz.com for information about our collection and use of personal data for sponsorship and to manage your podcast sponsorship preferences.NPR Privacy Policy"
-    },
-    {
-      "id": "7836a0e17ccf2e13",
-      "title": "How Democracy Can Save Itself from Runaway AI",
-      "show_name": "Pod Save America",
-      "network": "Crooked Media",
-      "category": "Politics",
-      "published_at": "2026-11-28T09:55:00Z",
-      "score": 3,
-      "link": "https://audioboom.com/posts/8981395",
-      "audio_url": "https://clrtpod.com/m/pscrb.fm/rss/p/mgln.ai/e/284/arttrk.com/p/CRMDA/dts.podtrac.com/redirect.mp3/audioboom.com/posts/8981395.mp3?modified=1795576703&sid=5166624&source=rss",
-      "audio_type": "audio/mpeg",
-      "show_image_url": "https://audioboom.com/i/43405962.jpg",
-      "description": "Lovett sits down with Max Tegmark, a leading expert and thinker on AI and the human response to it, to talk about the latest wave of evidence that the frontier labs aren’t taking safety seriously...",
-      "description_full": "Lovett sits down with Max Tegmark, a leading expert and thinker on AI and the human response to it, to talk about the latest wave of evidence that the frontier labs aren’t taking safety seriously enough, the urgent need for congressional action, pushing back on the tech oligarchy, and the need for humility in the development of powerful technologies. Then they discuss the nature of consciousness itself — and what it means for the next big steps in machine learning.Hate listening to ads? Become a Friends of the Pod subscriber for ad-free episodes of Pod Save America, Pod Save the World, Lovett or Leave It, Runaway Country, Offline with Jon Favreau, and more—plus exclusive content, including bonus episodes of Pod Save America. Subscribe now at crooked.com/friends, on Apple Podcasts, or through the Pod Save America YouTube channel.You can request a transcript by emailing transcripts@crooked.com. Include the podcast name, episode title, and air date. Please allow 48 hours for delivery."
+      "show_image_url": "https://media.npr.org/assets/img/2022/09/23/short-wave_tile_npr-network-01_sq-c268cdb6be92867b01c6ef7e65aed8d605525779.jpg?s=1400&c=66&f=jpg",
+      "description": "Machine Gods is a new podcast from NPR about the people, ideas, and technology driving the AI revolution. Today we're sharing one their recent episodes. Hosts Kevin Roose and Casey Newton unpack a...",
+      "description_full": "Machine Gods is a new podcast from NPR about the people, ideas, and technology driving the AI revolution. Today we're sharing one their recent episodes. Hosts Kevin Roose and Casey Newton unpack a leaked investor letter from Leopold Aschenbrenner's AI hedge fund Situational Awareness, which predicts superintelligence is coming in 2028. Then they share how they've been experimenting with personal AI agents, which seem pretty good at managing email but bad at buying concert tickets -- and really bad at betting Kevin's money on Kalshi. For more Machine Gods, follow the show on Apple, Spotify, YouTube, or wherever you watch or listen to podcasts. Short Wave returns with a new episode on Monday. Support public media with NPR+ and enjoy perks for over 25 podcasts like this one. This show’s perks include sponsor-free listening. Learn more at plus.npr.org.See pcm.adswizz.com for information about our collection and use of personal data for sponsorship and to manage your podcast sponsorship preferences.NPR Privacy Policy"
     },
     {
       "id": "f58277440bc64a4e",
@@ -649,19 +649,19 @@
       "description_full": "NPR launched NPR+ to give podcast listeners (a.k.a. you) a way to support public media. But how does the NPR+ business model actually work?Today, we’re sharing a bonus episode from our friends at NPR’s Planet Money.It’s a look under the hood of our subscriptions business: unpacking where the money goes and how our little corner of the podcast economy works.We'll also explain why NPR is winding down its single-show subscriptions, like Politics+ and Planet Money+.You can learn more about NPR+ here.See pcm.adswizz.com for information about our collection and use of personal data for sponsorship and to manage your podcast sponsorship preferences.NPR Privacy Policy"
     },
     {
-      "id": "62af8ae9e1c6c02c",
-      "title": "Digging In On Chain Restaurants",
-      "show_name": "Slate Money",
-      "network": "Slate",
-      "category": "Finance/Economics",
-      "published_at": "2026-11-28T08:00:00Z",
-      "score": 2,
-      "link": "https://shows.acast.com/slate-money/episodes/6b074b51da976410650e1a8b",
-      "audio_url": "https://sphinx.acast.com/p/open/s/695ead68a32e86d775858194/e/6b074b51da976410650e1a8b/media.mp3",
+      "id": "e429b4ae7aa7ffff",
+      "title": "Introducing: Existential with Josh Sharp",
+      "show_name": "Las Culturistas with Matt Rogers and Bowen Yang",
+      "network": "Independent",
+      "category": "Entertainment",
+      "published_at": "2026-12-05T05:00:00Z",
+      "score": 1,
+      "link": "https://omny.fm/shows/las-culturistas-with-matt-rogers-and-bowen-yang/introducing-existential-with-josh-sharp",
+      "audio_url": "https://podtrac.com/pts/redirect.mp3/pscrb.fm/rss/p/traffic.omny.fm/d/clips/e73c998e-6e60-432f-8610-ae210140c5b1/f6816727-c503-47ac-a7ac-ae2700391b1e/42875e55-8c07-4bc2-9b33-b51601447d72/audio.mp3?utm_source=Podcast&in_playlist=935c500f-8bb0-436b-ba7f-ae2700391b49",
       "audio_type": "audio/mpeg",
-      "show_image_url": "https://assets.pippa.io/shows/695ead68a32e86d775858194/show-cover.jpg",
-      "description": "This week: The nation is celebrating with food. Felix Salmon, Elizabeth Spiers, and Emily Peck bring on the Wall Street Journal’s Heather Haddon for a deep dive into the great American tradition of...",
-      "description_full": "This week: The nation is celebrating with food. Felix Salmon, Elizabeth Spiers, and Emily Peck bring on the Wall Street Journal’s Heather Haddon for a deep dive into the great American tradition of chain restaurants. They get into the history and economics of chains, the growing role of private equity, the rise of high-end international chains, and more! In the Slate Plus episode: The chains we love.Want to hear that discussion and hear more Slate Money? Join Slate Plus to unlock weekly bonus episodes. Plus, you’ll access ad-free listening across all your favorite Slate podcasts. You can subscribe directly from the Slate Money show page on Apple Podcasts and Spotify. Or, visit slate.com/moneyplus to get access wherever you listen. Podcast production by Jessamine Molli and Cheyna Roth. Hosted on Acast. See acast.com/privacy for more information."
+      "show_image_url": "https://www.omnycontent.com/d/programs/e73c998e-6e60-432f-8610-ae210140c5b1/f6816727-c503-47ac-a7ac-ae2700391b1e/image.jpg?t=1794944259&size=Large",
+      "description": "Existential is a (mostly) comedy podcast hosted by Josh Sharp that gives its guests a safe space to get existential. A podcast where comedians and quantum physicists are equally welcome. A podcast...",
+      "description_full": "Existential is a (mostly) comedy podcast hosted by Josh Sharp that gives its guests a safe space to get existential. A podcast where comedians and quantum physicists are equally welcome. A podcast that hopes to make its smart guests dumber and its dumb guests smarter. A podcast equally concerned with the highbrow theories on existence and the ridiculous minutiae of being human.  Listen here and subscribe to Existential with Josh Sharp on the iHeartRadio app or wherever you get your podcasts!See omnystudio.com/listener for privacy information."
     },
     {
       "id": "aa0f3577ba844fd6",
@@ -902,6 +902,36 @@
       "show_image_url": "https://media.npr.org/assets/img/2023/02/27/ibam_tile-2023_sq-7803f41ed0370749ef50b8afb21b3d35f64d3870.jpg?s=1400&c=66&f=jpg",
       "description": "Balding is often a natural process. So what makes it so scary?For many people, a receding hairline brings rising panic. And these days, treatments for balding abound: droves of men are flying to...",
       "description_full": "Balding is often a natural process. So what makes it so scary?For many people, a receding hairline brings rising panic. And these days, treatments for balding abound: droves of men are flying to Turkey to get hair transplants and telehealth startups are making millions on hair loss treatment subscriptions. But are there more cultural reasons why men in particular fear hair loss? What about balding women? And who stands to profit off that insecurity?To get into it, Brittany is joined by Bianca Bosker, a journalist and author who’s written about the hair loss industry for The Cut, and Barrett Swanson, contributing editor at Harper’s Magazine and writer for the New York Times Magazine.For more episodes on beauty standards and culture, check out:The morbid lifelessness of modern beautyThe heavy weight of diet cultureThe naked truth of beautySupport public media with NPR+ and enjoy perks for over 25 podcasts like this one. This show’s perks include sponsor-free listening. Learn more at plus.npr.org.See pcm.adswizz.com for information about our collection and use of personal data for sponsorship and to manage your podcast sponsorship preferences.NPR Privacy Policy"
+    },
+    {
+      "id": "2be16ead9f2de0ea",
+      "title": "Jesse Eisenberg Is Riddled With Jewish Guilt. He Wishes He’d Earned It.",
+      "show_name": "The Daily",
+      "network": "NY Times",
+      "category": "Politics",
+      "published_at": "2026-12-05T10:00:00Z",
+      "score": 0,
+      "link": "https://www.nytimes.com/the-daily",
+      "audio_url": "https://dts.podtrac.com/redirect.mp3/pdst.fm/e/pfx.vpixl.com/6qj4J/pscrb.fm/rss/p/tracking.swap.fm/track/4jdbJYYRKqK96EGqOzQb/nyt.simplecastaudio.com/03d8b493-87fc-4bd1-931f-8a8e9b945d8a/episodes/bc666646-f200-4063-8af1-03d086306453/audio/128/default.mp3?aid=rss_feed&awCollectionId=03d8b493-87fc-4bd1-931f-8a8e9b945d8a&awEpisodeId=bc666646-f200-4063-8af1-03d086306453&feed=Sl5CSM3S",
+      "audio_type": "audio/mpeg",
+      "show_image_url": "https://image.simplecastcdn.com/images/7f2f4c05-9c2f-4deb-82b7-b538062bc22d/73549bf1-94b3-40ff-8aeb-b4054848ec1b/3000x3000/the-daily-album-art-original.jpg?aid=rss_feed",
+      "description": "The actor-writer-director on identity, anxiety and wrestling with the guilt of his easy life.",
+      "description_full": "The actor-writer-director on identity, anxiety and wrestling with the guilt of his easy life."
+    },
+    {
+      "id": "e1fdefa462eb3900",
+      "title": "Decoding the Cybersecurity Panic",
+      "show_name": "Slate Money",
+      "network": "Slate",
+      "category": "Finance/Economics",
+      "published_at": "2026-12-05T08:00:00Z",
+      "score": 0,
+      "link": "https://shows.acast.com/slate-money/episodes/6b131bbc8bb2c8f3b0ee06d2",
+      "audio_url": "https://sphinx.acast.com/p/open/s/695ead68a32e86d775858194/e/6b131bbc8bb2c8f3b0ee06d2/media.mp3",
+      "audio_type": "audio/mpeg",
+      "show_image_url": "https://assets.pippa.io/shows/695ead68a32e86d775858194/show-cover.jpg",
+      "description": "This week: The NSA and the major tech companies issued an urgent warning about how A.I. is accelerating threats to cybersecurity. To help break down what they’re actually talking about and how...",
+      "description_full": "This week: The NSA and the major tech companies issued an urgent warning about how A.I. is accelerating threats to cybersecurity. To help break down what they’re actually talking about and how worried we should be, Felix Salmon, Elizabeth Spiers, and Emily Peck are joined by Axios’ cybersecurity reporter Sam Sabin. Then, the hosts take a look at how legendary investor Warren Buffett was remembered in the press–and what will happen to all that money now that he’s gone. And finally, they discuss how the results of Spain’s election reveals the power of housing policy.In the Slate Plus episode: The Advent of the Adult Advent CalendarWant to hear that discussion and hear more Slate Money? Join Slate Plus to unlock weekly bonus episodes. Plus, you’ll access ad-free listening across all your favorite Slate podcasts. You can subscribe directly from the Slate Money show page on Apple Podcasts and Spotify. Or, visit slate.com/moneyplus to get access wherever you listen. Podcast production by Jessamine Molli and Cheyna Roth. Hosted on Acast. See acast.com/privacy for more information."
     },
     {
       "id": "e88f43d7f0c1786d",
@@ -1307,21 +1337,6 @@
       "show_image_url": "https://media.npr.org/assets/img/2024/03/25/the-indicator_2024_sq-121249a297878ab2327b321c997ab870300ec659.jpg?s=1400&c=66&f=jpg",
       "description": "What happens when an ecological problem becomes big business? On today’s episode: Inside Maui’s booming venison biz, where invasive deer are becoming a hot commodity.Fact checking by Sierra...",
       "description_full": "What happens when an ecological problem becomes big business? On today’s episode: Inside Maui’s booming venison biz, where invasive deer are becoming a hot commodity.Fact checking by Sierra Juarez.Your Next Listen –The cost of saving a species–Over 2,000 episodes in our archive on the NPR AppConnect with The Indicator from Planet Money–The Indicator newsletter — a weekly roundup of news, ideas and staff picks. –Instagram, TikTok and YouTube –Find the Planet Money book –Find the Planet Money game, Sell Me A Sasquatch, and other merch at the NPR Shop!Support public media with NPR+ and enjoy perks for over 25 podcasts like this one. This show’s perks include sponsor-free listening. Learn more at plus.npr.org.See pcm.adswizz.com for information about our collection and use of personal data for sponsorship and to manage your podcast sponsorship preferences.NPR Privacy Policy"
-    },
-    {
-      "id": "2e10ed6cc17ab0df",
-      "title": "Pedro Pascal’s Life Began With a Rupture. He’s Still Coming to Terms With It.",
-      "show_name": "The Daily",
-      "network": "NY Times",
-      "category": "Politics",
-      "published_at": "2026-11-28T10:00:00Z",
-      "score": 0,
-      "link": "https://www.nytimes.com/the-daily",
-      "audio_url": "https://dts.podtrac.com/redirect.mp3/pdst.fm/e/pfx.vpixl.com/6qj4J/pscrb.fm/rss/p/tracking.swap.fm/track/4jdbJYYRKqK96EGqOzQb/nyt.simplecastaudio.com/03d8b493-87fc-4bd1-931f-8a8e9b945d8a/episodes/9d97bb88-b972-4928-9d52-b0f042958a59/audio/128/default.mp3?aid=rss_feed&awCollectionId=03d8b493-87fc-4bd1-931f-8a8e9b945d8a&awEpisodeId=9d97bb88-b972-4928-9d52-b0f042958a59&feed=Sl5CSM3S",
-      "audio_type": "audio/mpeg",
-      "show_image_url": "https://image.simplecastcdn.com/images/7f2f4c05-9c2f-4deb-82b7-b538062bc22d/73549bf1-94b3-40ff-8aeb-b4054848ec1b/3000x3000/the-daily-album-art-original.jpg?aid=rss_feed",
-      "description": "At 51, the actor and “Behemoth!” star is navigating his past and embracing his present.",
-      "description_full": "At 51, the actor and “Behemoth!” star is navigating his past and embracing his present."
     }
   ]
 }
