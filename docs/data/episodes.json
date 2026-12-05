@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-04T19:37:34.752329Z",
+  "generated_at": "2026-12-05T04:09:53.470328Z",
   "lookback_days": 7,
-  "episode_count": 86,
+  "episode_count": 88,
   "episodes": [
     {
       "id": "10829fd2cd0b7ff1",
@@ -244,6 +244,36 @@
       "description_full": "Before Jensen Huang's reinstatement as CEO of Nvidia, the China hawks in DC were ascendant. But that no longer seems to be the case — US government officials reportedly told Nvidia's board that his “reinstatement poses no national security risk” and President Trump has repeatedly downplayed Huang's affair with an alleged Chinese intelligence asset. So where do things stand now? Will Nvidia have to change how it operates its business in Asia? Is Jensen too big to fail? And did the President's wading into the Nvidia saga fundamentally change the government's relationship with corporate America? Louis-Vincent Gave, co-founder and CEO of Gavekal, knows the dynamics of the US-China rivalry better than just about anyone. Today, we speak to him about why, after the Jensen saga, the US and China have started to resemble each other. We also talk about China's own K-shaped economy, the implications of Trump bailing out the stock market, and the growing divide on China that is emerging within the US government. Read more:US Targets China, EU With New Tariffs Citing OvercapacityAsia Data Centers Sound Out US Clients to Replace China Demand Only http://Bloomberg.com subscribers can get the Odd Lots newsletter in their inbox each week, plus unlimited access to the site and app. Subscribe at  bloomberg.com/subscriptions/oddlots Subscribe to the Odd Lots NewsletterJoin the conversation: discord.gg/oddlotsSee omnystudio.com/listener for privacy information."
     },
     {
+      "id": "1e8db539ddc6eb50",
+      "title": "Senators grill Huang; SCOTUS talks about guns",
+      "show_name": "The NPR Politics Podcast",
+      "network": "NPR",
+      "category": "Politics",
+      "published_at": "2026-12-04T21:09:44Z",
+      "score": 4,
+      "link": "https://www.npr.org/2026/12/04/nx-s1-6064838/senators-grill-huang-scotus-talks-about-guns",
+      "audio_url": "https://prfx.byspotify.com/e/play.podtrac.com/npr-510310/npr.simplecastaudio.com/81c2d960-75d6-4dba-9f07-0bfade0db7ce/episodes/b7c62f7c-6b89-44cb-a685-8a304e74e870/audio/128/default.mp3?awCollectionId=81c2d960-75d6-4dba-9f07-0bfade0db7ce&awEpisodeId=b7c62f7c-6b89-44cb-a685-8a304e74e870&feed=iDPaKWvZ&t=podcast&e=nx-s1-6064838&p=510310&d=1820&size=29135142",
+      "audio_type": "audio/mpeg",
+      "show_image_url": "https://media.npr.org/assets/img/2024/01/11/podcast-politics_2023_update1_sq-eaabdbd6adb312e163cb96909efd902cc2e9e004.jpg?s=1400&c=66&f=jpg",
+      "description": "Embattled NVIDIA CEO Jensen Huang faced tough bipartisan questioning from senators this week as they continue to investigate how AI chips his company makes ended up in China and elsewhere. We discuss...",
+      "description_full": "Embattled NVIDIA CEO Jensen Huang faced tough bipartisan questioning from senators this week as they continue to investigate how AI chips his company makes ended up in China and elsewhere. We discuss what happened.Then, the Supreme Court heard oral arguments on whether assault-style rifles can be banned at the local and state levels. We break down the arguments.And, as usual on Fridays, Can't Let It Go.This episode: voting correspondent Miles Parks, senior national political correspondent Tamara Keith, technology correspondent John Ruwitch, justice & Supreme Court correspondent Carrie Johnson, and political reporter Elena Moore.This podcast was produced and edited by Casey Morell and Bria Suggs.Our executive producer is Muthoni Muturi.Support public media with NPR+ and enjoy perks for over 25 podcasts like this one. This show’s perks include bonus episodes and sponsor-free listening. Learn more at plus.npr.org.See pcm.adswizz.com for information about our collection and use of personal data for sponsorship and to manage your podcast sponsorship preferences.NPR Privacy Policy"
+    },
+    {
+      "id": "6d294290bca94437",
+      "title": "Guy Cecil: Rejecting a Theology of Hate",
+      "show_name": "The Bulwark Daily",
+      "network": "The Bulwark",
+      "category": "Politics",
+      "published_at": "2026-12-04T20:13:32Z",
+      "score": 4,
+      "link": "https://audioboom.com/posts/8985697",
+      "audio_url": "https://clrtpod.com/m/pscrb.fm/rss/p/dts.podtrac.com/redirect.mp3/audioboom.com/posts/8985697.mp3?modified=1796413633&sid=5114286&source=rss",
+      "audio_type": "audio/mpeg",
+      "show_image_url": "https://audioboom.com/i/43772354.jpg",
+      "description": "The crop of Democratic candidates who centered their faith and their values as their origin story successfully deflected Republican attacks and showed culturally conservative voters that the...",
+      "description_full": "The crop of Democratic candidates who centered their faith and their values as their origin story successfully deflected Republican attacks and showed culturally conservative voters that the religious left can offer a better alternative to the faith-centered hate of many MAGA political leaders. Cecil, who advised Adam Hamilton, tells Tim that the success of the incoming senator’s campaign—along with Talarico’s, Colom’s, and Rob Sand’s—shows how even nonreligious candidates should talk to voters. Plus: Elon and Trump’s super PAC wasted almost a billion dollars on the midterms, Haley Stevens was one of Schumer’s biggest misses, Gavin needs to learn the difference between criticism and cancellation, and apologies for wretched visions of Ralph Reed in a very tiny swimsuit.Democratic strategist Guy Cecil joins Tim Miller for the weekend pod.show notes:\nThis week’s episode of “The Next Level”\nThe Bulwark store"
+    },
+    {
       "id": "d22e239dee56f88b",
       "title": "Two Huangs Don’t Make a Right",
       "show_name": "Pod Save America",
@@ -347,21 +377,6 @@
       "show_image_url": "https://www.omnycontent.com/d/playlist/e73c998e-6e60-432f-8610-ae210140c5b1/e0709a39-232b-4483-8e4f-b24c0111ae2c/64b4c224-562e-4b2f-9f31-b24c0111ae53/image.jpg?t=1738340415&size=Large",
       "description": "Last week, we followed the rise of sugar over the centuries from rare luxury to dietary staple, leaving one big question unanswered: what is our sugar consumption doing to our health? That’s what we...",
       "description_full": "Last week, we followed the rise of sugar over the centuries from rare luxury to dietary staple, leaving one big question unanswered: what is our sugar consumption doing to our health? That’s what we aim to address in this week’s episode. First, we break down the different types of sugar and how our body processes them. Is there any real difference in sodas made with corn syrup vs cane sugar? Great question. Then, we explore how much sugar people consume around the world. Does the US have a particularly sweet sweet tooth or are we not alone in our love for sugar? Another good question. Finally, we dig into the messy data on sugar consumption and negative health outcomes. With sugar being so ubiquitous in our diet and so challenging to avoid, how is our health paying the cost? We’ll do our best to answer all these questions and more in this bittersweet episode. Support this podcast by shopping our latest sponsor deals and promotions at this link: https://bit.ly/3WwtIAuSee omnystudio.com/listener for privacy information."
-    },
-    {
-      "id": "a75c5b022c8fa24f",
-      "title": "The economics of podcasting and NPR+",
-      "show_name": "Planet Money",
-      "network": "NPR",
-      "category": "Finance/Economics",
-      "published_at": "2026-11-27T22:00:00Z",
-      "score": 4,
-      "link": "https://www.npr.org/2026/11/27/nx-s1-6053171/the-economics-of-podcasting-and-npr",
-      "audio_url": "https://tracking.swap.fm/track/XvDEoI11TR00olTUO8US/prfx.byspotify.com/e/play.podtrac.com/npr-510289/npr.simplecastaudio.com/43b5acee-463e-4612-95ad-d2596d9dd337/episodes/0e664c82-59be-42a0-a5df-6a001ae5216e/audio/128/default.mp3?awCollectionId=43b5acee-463e-4612-95ad-d2596d9dd337&awEpisodeId=0e664c82-59be-42a0-a5df-6a001ae5216e&feed=hvWWWzRv&t=podcast&e=nx-s1-6053171&p=510289&d=1451&size=23220602",
-      "audio_type": "audio/mpeg",
-      "show_image_url": "https://media.npr.org/assets/img/2022/10/24/pm_new_tile_2022_sq-e543deddd0a46a98be481b46e6a72efa6b52236f.jpg?s=1400&c=66&f=jpg",
-      "description": "NPR launched NPR+ to give podcast listeners (a.k.a. you) a way to support public media. But how does the NPR+ business model actually work?On today’s show, we look under the hood of our subscriptions...",
-      "description_full": "NPR launched NPR+ to give podcast listeners (a.k.a. you) a way to support public media. But how does the NPR+ business model actually work?On today’s show, we look under the hood of our subscriptions business: unpacking where the money goes, what it means to us at Planet Money, and how our little corner of the podcast economy works. We’ll also explain why NPR is winding down Planet Money+ and other single-show subscriptions.This was originally released as a Planet Money bonus episode. We’re sharing it now with everyone in the feed.You can learn more about NPR+ here.Read: - Our book: Planet Money: A Guide to the Economic Forces That Shape Your Life- Our weekly longform Planet Money newsletter- Our weekly Indicator round-up newsletterFollow: - Instagram- TikTok- YouTube- FacebookSupport public media with NPR+ and enjoy perks for over 25 podcasts like this one. This show’s perks include bonus episodes and sponsor-free listening. Learn more at plus.npr.org.This episode was produced by Brent Baughman with help from Viet Le. Alex Goldmark is Planet Money’s executive producer. He also edited this episode.See pcm.adswizz.com for information about our collection and use of personal data for sponsorship and to manage your podcast sponsorship preferences.NPR Privacy Policy"
     },
     {
       "id": "f56f1890f0c9aeb7",
@@ -649,6 +664,36 @@
       "description_full": "This week: The nation is celebrating with food. Felix Salmon, Elizabeth Spiers, and Emily Peck bring on the Wall Street Journal’s Heather Haddon for a deep dive into the great American tradition of chain restaurants. They get into the history and economics of chains, the growing role of private equity, the rise of high-end international chains, and more! In the Slate Plus episode: The chains we love.Want to hear that discussion and hear more Slate Money? Join Slate Plus to unlock weekly bonus episodes. Plus, you’ll access ad-free listening across all your favorite Slate podcasts. You can subscribe directly from the Slate Money show page on Apple Podcasts and Spotify. Or, visit slate.com/moneyplus to get access wherever you listen. Podcast production by Jessamine Molli and Cheyna Roth. Hosted on Acast. See acast.com/privacy for more information."
     },
     {
+      "id": "aa0f3577ba844fd6",
+      "title": "How Warren Buffett actually got rich",
+      "show_name": "Planet Money",
+      "network": "NPR",
+      "category": "Finance/Economics",
+      "published_at": "2026-12-04T22:35:02Z",
+      "score": 1,
+      "link": "https://www.npr.org/2026/12/04/nx-s1-6065758/warren-buffett-geico-berkshire-hathaway",
+      "audio_url": "https://tracking.swap.fm/track/XvDEoI11TR00olTUO8US/prfx.byspotify.com/e/play.podtrac.com/npr-510289/npr.simplecastaudio.com/43b5acee-463e-4612-95ad-d2596d9dd337/episodes/8d760491-6c16-48ff-9f59-e4a0f4359191/audio/128/default.mp3?awCollectionId=43b5acee-463e-4612-95ad-d2596d9dd337&awEpisodeId=8d760491-6c16-48ff-9f59-e4a0f4359191&feed=hvWWWzRv&t=podcast&e=nx-s1-6065758&p=510289&d=1218&size=19499116",
+      "audio_type": "audio/mpeg",
+      "show_image_url": "https://media.npr.org/assets/img/2022/10/24/pm_new_tile_2022_sq-e543deddd0a46a98be481b46e6a72efa6b52236f.jpg?s=1400&c=66&f=jpg",
+      "description": "Behind the Midwestern aphorisms, and love of Cherry Coke, Warren Buffett was a ruthless capitalist — maybe the most famous one of our age. Today on the show, we look at three of Buffett’s most...",
+      "description_full": "Behind the Midwestern aphorisms, and love of Cherry Coke, Warren Buffett was a ruthless capitalist — maybe the most famous one of our age. Today on the show, we look at three of Buffett’s most influential deals and what they can teach us about the way modern capitalism works. Read: Our book: Planet Money: A Guide to the Economic Forces That Shape Your Life Our weekly longform Planet Money newsletterOur weekly Indicator round-up newsletterFollow: InstagramTikTokYouTubeFacebookSupport public media with NPR+ and enjoy perks for over 25 podcasts like this one. This show’s perks include bonus episodes and sponsor-free listening. Learn more at plus.npr.org.This episode of Planet Money was produced by Emma Peaslee. It was edited by Marianne McCune. It was fact checked by Sierra Juarez with help from Vito Emanuel. Alex Goldmark is Planet Money’s executive producer. Music: NPR Source Audio  - \"Bang Bang Bumper Car,\" \"Groovin On Through,\" and \"Razor Blade Disco\"See pcm.adswizz.com for information about our collection and use of personal data for sponsorship and to manage your podcast sponsorship preferences.NPR Privacy Policy"
+    },
+    {
+      "id": "5cef9f22aaef58e5",
+      "title": "\"Gender Euphoria\" (w/ Matt + Bowen)",
+      "show_name": "Las Culturistas with Matt Rogers and Bowen Yang",
+      "network": "Independent",
+      "category": "Entertainment",
+      "published_at": "2026-12-04T12:00:00Z",
+      "score": 1,
+      "link": "https://omny.fm/shows/las-culturistas-with-matt-rogers-and-bowen-yang/gender-euphoria-w-matt-bowen",
+      "audio_url": "https://podtrac.com/pts/redirect.mp3/pscrb.fm/rss/p/traffic.omny.fm/d/clips/e73c998e-6e60-432f-8610-ae210140c5b1/f6816727-c503-47ac-a7ac-ae2700391b1e/3f848223-a18b-40c7-b513-b513013a14e6/audio.mp3?utm_source=Podcast&in_playlist=935c500f-8bb0-436b-ba7f-ae2700391b49",
+      "audio_type": "audio/mpeg",
+      "show_image_url": "https://www.omnycontent.com/d/programs/e73c998e-6e60-432f-8610-ae210140c5b1/f6816727-c503-47ac-a7ac-ae2700391b1e/image.jpg?t=1794944259&size=Large",
+      "description": "Matt + Bowen (briefly featuring Jared) hop on zoom for a lo-fi, good old fashioned culture catchup! GTA6 continues to dominate the cultch, as well as the lives of our hosts. Also, Da’Vine Joy...",
+      "description_full": "Matt + Bowen (briefly featuring Jared) hop on zoom for a lo-fi, good old fashioned culture catchup! GTA6 continues to dominate the cultch, as well as the lives of our hosts. Also, Da’Vine Joy Randolph announced as Bo’s Oh, Mary! successor, thoughts on Survivor’s Sharonda as a potential new All Time Great, and a countdown of the Top 5 best reality show Talking Heads of all time.See omnystudio.com/listener for privacy information."
+    },
+    {
       "id": "d0da058e4cdefe4d",
       "title": "698. Is Happiness the Wrong Goal?",
       "show_name": "Freakonomics Radio",
@@ -902,21 +947,6 @@
       "show_image_url": "https://image.simplecastcdn.com/images/2c9187d6-9dff-4257-bc55-469cf13afd48/60a2cfed-b8ca-460b-abb8-8ab0afb3fa8c/3000x3000/radiolab-showsquare-3000x3000.jpg?aid=rss_feed",
       "description": "You can cut an organ out of one person and stitch it into another person. But that’s the easy part.",
       "description_full": "You can cut an organ out of one person and stitch it into another person. But that’s the easy part."
-    },
-    {
-      "id": "5cef9f22aaef58e5",
-      "title": "\"Gender Euphoria\" (w/ Matt + Bowen)",
-      "show_name": "Las Culturistas with Matt Rogers and Bowen Yang",
-      "network": "Independent",
-      "category": "Entertainment",
-      "published_at": "2026-12-04T12:00:00Z",
-      "score": 0,
-      "link": "https://omny.fm/shows/las-culturistas-with-matt-rogers-and-bowen-yang/gender-euphoria-w-matt-bowen",
-      "audio_url": "https://podtrac.com/pts/redirect.mp3/pscrb.fm/rss/p/traffic.omny.fm/d/clips/e73c998e-6e60-432f-8610-ae210140c5b1/f6816727-c503-47ac-a7ac-ae2700391b1e/3f848223-a18b-40c7-b513-b513013a14e6/audio.mp3?utm_source=Podcast&in_playlist=935c500f-8bb0-436b-ba7f-ae2700391b49",
-      "audio_type": "audio/mpeg",
-      "show_image_url": "https://www.omnycontent.com/d/programs/e73c998e-6e60-432f-8610-ae210140c5b1/f6816727-c503-47ac-a7ac-ae2700391b1e/image.jpg?t=1794944259&size=Large",
-      "description": "See omnystudio.com/listener for privacy information.",
-      "description_full": "See omnystudio.com/listener for privacy information."
     },
     {
       "id": "61a76f7e68ebea3d",
