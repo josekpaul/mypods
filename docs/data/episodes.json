@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-10T11:10:40.682230Z",
+  "generated_at": "2026-12-11T04:11:26.430158Z",
   "lookback_days": 7,
-  "episode_count": 91,
+  "episode_count": 92,
   "episodes": [
     {
       "id": "10829fd2cd0b7ff1",
@@ -32,6 +32,21 @@
       "show_image_url": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/3000x3000+0+0/resize/1400/quality/66/format/jpg/?url=http%3A%2F%2Fnpr-brightspot.s3.amazonaws.com%2Faf%2F5e%2Fcce9847a4c6293486671ce4e36c0%2Fnpr-music-podcast-feed-tile.png",
       "description": "We count down the top 10 songs of the year, selected and ranked by the NPR Music team.View the complete list of 50 ranked songs from NPR Music, along with our list of the 26 best albums of the...",
       "description_full": "We count down the top 10 songs of the year, selected and ranked by the NPR Music team.View the complete list of 50 ranked songs from NPR Music, along with our list of the 26 best albums of the year.Tell us what you think with a review on Apple or Spotify wherever you listen to podcasts.Questions, comments, suggestions or feedback of any kind always welcome: allsongs@npr.orgSupport public media with NPR+ and enjoy perks for over 25 podcasts like this one. This show’s perks include bonus episodes and sponsor-free listening. Learn more at plus.npr.org.See pcm.adswizz.com for information about our collection and use of personal data for sponsorship and to manage your podcast sponsorship preferences.NPR Privacy Policy"
+    },
+    {
+      "id": "cf88428b9238c3a0",
+      "title": "Congress stares down another shutdown",
+      "show_name": "The NPR Politics Podcast",
+      "network": "NPR",
+      "category": "Politics",
+      "published_at": "2026-12-10T20:58:25Z",
+      "score": 10,
+      "link": "https://www.npr.org/2026/12/10/nx-s1-6071621/congress-stares-down-another-shutdown",
+      "audio_url": "https://prfx.byspotify.com/e/play.podtrac.com/npr-510310/npr.simplecastaudio.com/81c2d960-75d6-4dba-9f07-0bfade0db7ce/episodes/fa178302-27db-4019-a9e2-4b6082d547d0/audio/128/default.mp3?awCollectionId=81c2d960-75d6-4dba-9f07-0bfade0db7ce&awEpisodeId=fa178302-27db-4019-a9e2-4b6082d547d0&feed=iDPaKWvZ&t=podcast&e=nx-s1-6071621&p=510310&d=973&size=15583234",
+      "audio_type": "audio/mpeg",
+      "show_image_url": "https://media.npr.org/assets/img/2024/01/11/podcast-politics_2023_update1_sq-eaabdbd6adb312e163cb96909efd902cc2e9e004.jpg?s=1400&c=66&f=jpg",
+      "description": "Lawmakers have until Friday to fund the government. If they don't, the 119th Congress will oversee its fourth government shutdown. We look at the sticking points in the latest funding fight, and the...",
+      "description_full": "Lawmakers have until Friday to fund the government. If they don't, the 119th Congress will oversee its fourth government shutdown. We look at the sticking points in the latest funding fight, and the likelihood of a fix.This episode: voting correspondent Miles Parks, congressional reporter Sam Gringlas, and White House correspondent Franco Ordoñez.This podcast was produced and edited by Casey Morell and Bria Suggs.Our executive producer is Muthoni Muturi.Support public media with NPR+ and enjoy perks for over 25 podcasts like this one. This show’s perks include bonus episodes and sponsor-free listening. Learn more at plus.npr.org.See pcm.adswizz.com for information about our collection and use of personal data for sponsorship and to manage your podcast sponsorship preferences.NPR Privacy Policy"
     },
     {
       "id": "a0056368fbb9a2c3",
@@ -92,6 +107,21 @@
       "show_image_url": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/3000x3000+0+0/resize/1400/quality/66/format/jpg/?url=http%3A%2F%2Fnpr-brightspot.s3.amazonaws.com%2Faf%2F5e%2Fcce9847a4c6293486671ce4e36c0%2Fnpr-music-podcast-feed-tile.png",
       "description": "NPR Music's critics, hosts and editors attempt to wrap their arms around 2026 with this countdown of the year's best albums, hand-picked from every corner and crevice of the musical multiverse.NPR...",
       "description_full": "NPR Music's critics, hosts and editors attempt to wrap their arms around 2026 with this countdown of the year's best albums, hand-picked from every corner and crevice of the musical multiverse.NPR critics Ann Powers, Rodney Carmichael and Nate Chinen (of WRTI in Philadelphia) join host Stephen Thompson to count down the team’s 10 favorite albums of the year.Read our entire list of the 26 best albums of 2026 on NPR.orgCredits:Host: Stephen ThompsonGuests: Ann Powers, Rodney Carmichael, Nate Chinen (WRTI)Audio Producers: Sam Paulson, Noah CaldwellProducer: Elle MannionEditor: Jacob GanzExecutive Producer: Otis HartSupport public media with NPR+ and enjoy perks for over 25 podcasts like this one. This show’s perks include bonus episodes and sponsor-free listening. Learn more at plus.npr.org.See pcm.adswizz.com for information about our collection and use of personal data for sponsorship and to manage your podcast sponsorship preferences.NPR Privacy Policy"
+    },
+    {
+      "id": "0a773446248c9dbe",
+      "title": "The Late Set: The best jazz albums of 2026",
+      "show_name": "NPR Music",
+      "network": "NPR",
+      "category": "Art",
+      "published_at": "2026-12-10T13:44:25Z",
+      "score": 8,
+      "link": "https://www.npr.org/2026/12/10/nx-s1-6071570/the-late-set-the-best-jazz-albums-of-2026",
+      "audio_url": "https://prfx.byspotify.com/e/play.podtrac.com/npr-510019/npr.simplecastaudio.com/afbbcc66-ab00-44f2-903d-1a96ab240270/episodes/a7ec26dc-0e24-488c-997b-7f74ec1036b5/audio/256/default.mp3?awCollectionId=afbbcc66-ab00-44f2-903d-1a96ab240270&awEpisodeId=a7ec26dc-0e24-488c-997b-7f74ec1036b5&feed=VUaq3kJJ&t=podcast&e=nx-s1-6071570&p=510019&d=2234&size=71490313",
+      "audio_type": "audio/mpeg",
+      "show_image_url": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/3000x3000+0+0/resize/1400/quality/66/format/jpg/?url=http%3A%2F%2Fnpr-brightspot.s3.amazonaws.com%2Faf%2F5e%2Fcce9847a4c6293486671ce4e36c0%2Fnpr-music-podcast-feed-tile.png",
+      "description": "In this episode of the NPR Music podcast, we dig into the best jazz albums of 2026, courtesy of NPR Member station WRTI in Philadelphia. You're about to listen to the latest episode of The Late Set,...",
+      "description_full": "In this episode of the NPR Music podcast, we dig into the best jazz albums of 2026, courtesy of NPR Member station WRTI in Philadelphia. You're about to listen to the latest episode of The Late Set, a biweekly jazz conversation podcast hosted by frequent NPR jazz critic Nate Chinen and Josh Jackson, one of public radio's most knowledgable DJs.Earlier this year, The Late Set was recognized as a Gold-level podcast in the Talk category at the 2026 Signal Awards, sharing the honor with Wired and Mehdi Hasan. On any given episode, Nate and Josh connect with artists, and each other, for straight talk and in-depth interviews. Just like a hang at the end of the gig, in the back of the club, it’s direct, unfiltered and illuminating, revealing the music and its culture in a deeper light.Subscribe to WRTI's The Late Set on Apple Podcasts, Spotify, the NPR app or wherever you get your podcasts.Support public media with NPR+ and enjoy perks for over 25 podcasts like this one. This show’s perks include bonus episodes and sponsor-free listening. Learn more at plus.npr.org.See pcm.adswizz.com for information about our collection and use of personal data for sponsorship and to manage your podcast sponsorship preferences.NPR Privacy Policy"
     },
     {
       "id": "c819b6f1a053baf8",
@@ -229,22 +259,22 @@
       "description_full": "Alexandria Ocasio-Cortez’s announcement that she’s running for Senate in 2028 opens the door for others on the left to jump into the presidential race. Tim hopes those potential progressives exhibit the kind of pragmatism that AOC has shown by speaking to moderates. Then: Tim speaks with journalist Kevin Roose about how officials at the country’s top AI labs are genuinely freaked out about the risks of an AI doomsday. And they’re nearly begging leaders in Washington to impose real regulation and a slowdown. There is no “kill switch.” Kevin Roose joins Tim Miller as part of a stepped-up effort on The Bulwark Daily to cover AI and the risks it poses to our society and our democracy.show notes:\nKevin's latest book, \"The AGI Chronicles: The Inside Story of the Race to Create an Artificial Superintelligence\"\n“Machine Gods” podcast, hosted by Kevin and Casey Newton\nJVL’s ‘Triad’ on Huangageddon\nDan Selsam’s statement on AI risks, referenced by Tim\n“The Making of the Atomic Bomb,” by Richard Rhodes\nTix for the live show in Biloxi on Jan. 8 go on sale Friday\nTNL is LIVE tonight at 7pm ET on YouTube and Substack\n\nFollow “Reporter and the Spy” on Apple Podcasts, on Spotify, on YouTube, orwherever you get your podcasts\n\nThe Bulwark store\nAdditional $5 off at https://auraframes.com/pdp/THEBULWARK. Promo CodeTHEBULWARK\nGet 20% off your DeleteMe plan when you go tojoindeleteme.com/BULWARK and use promo code BULWARK at checkout."
     },
     {
-      "id": "e3b045128254d0fe",
-      "title": "The brouhaha over BAAJA",
-      "show_name": "The NPR Politics Podcast",
+      "id": "26ec5daad9713ce2",
+      "title": "The ‘Secret History’ of White Christian Women",
+      "show_name": "Fresh Air",
       "network": "NPR",
-      "category": "Politics",
-      "published_at": "2026-12-03T20:58:56Z",
-      "score": 6,
-      "link": "https://www.npr.org/2026/12/03/nx-s1-6063480/the-brouhaha-over-baaja",
-      "audio_url": "https://prfx.byspotify.com/e/play.podtrac.com/npr-510310/npr.simplecastaudio.com/81c2d960-75d6-4dba-9f07-0bfade0db7ce/episodes/2774fca1-d32a-4a12-92bf-fae5035a1c3c/audio/128/default.mp3?awCollectionId=81c2d960-75d6-4dba-9f07-0bfade0db7ce&awEpisodeId=2774fca1-d32a-4a12-92bf-fae5035a1c3c&feed=iDPaKWvZ&t=podcast&e=nx-s1-6063480&p=510310&d=992&size=15880403",
+      "category": "Art",
+      "published_at": "2026-12-10T19:06:47Z",
+      "score": 5,
+      "link": "https://www.npr.org/2026/12/10/nx-s1-6071943/the-secret-history-of-white-christian-women",
+      "audio_url": "https://prfx.byspotify.com/e/play.podtrac.com/npr-381444908/npr.simplecastaudio.com/49850946-31c1-4953-8129-0d718420c400/episodes/aad7e0c0-1c3d-4e90-9ed9-2ed449329e08/audio/128/default.mp3?awCollectionId=49850946-31c1-4953-8129-0d718420c400&awEpisodeId=aad7e0c0-1c3d-4e90-9ed9-2ed449329e08&feed=jBsBZBHh&t=podcast&e=nx-s1-6071943&p=381444908&d=2691&size=43070362",
       "audio_type": "audio/mpeg",
-      "show_image_url": "https://media.npr.org/assets/img/2024/01/11/podcast-politics_2023_update1_sq-eaabdbd6adb312e163cb96909efd902cc2e9e004.jpg?s=1400&c=66&f=jpg",
-      "description": "President Trump signed the Bipartisan American Affordability and Jobs Act, or BAAJA, today. It's being hailed by supporters as a massive effort to make it easier for energy projects to be built. But...",
-      "description_full": "President Trump signed the Bipartisan American Affordability and Jobs Act, or BAAJA, today. It's being hailed by supporters as a massive effort to make it easier for energy projects to be built. But critics say the environmental impacts of the bill will do more harm than good. We unpack what the law will do, and how it got through Congress.This episode: voting correspondent Miles Parks, congressional reporter Sam Gringlas, and climate reporter Julia Simon.This podcast was produced and edited by Casey Morell and Bria Suggs.Our executive producer is Muthoni Muturi.Support public media with NPR+ and enjoy perks for over 25 podcasts like this one. This show’s perks include bonus episodes and sponsor-free listening. Learn more at plus.npr.org.See pcm.adswizz.com for information about our collection and use of personal data for sponsorship and to manage your podcast sponsorship preferences.NPR Privacy Policy"
+      "show_image_url": "https://media.npr.org/assets/img/2022/09/23/fresh-air_tile_npr-network-01_sq-9b42f217746df08ce5a26c500024dd979ff94178.jpg?s=1400&c=66&f=jpg",
+      "description": "How has Evangelical Christian pop culture, including romance novels, wall art and clothing, shaped many Christian women’s understanding of their gender? Kristin Kobes Du Mez talks with Terry Gross...",
+      "description_full": "How has Evangelical Christian pop culture, including romance novels, wall art and clothing, shaped many Christian women’s understanding of their gender? Kristin Kobes Du Mez talks with Terry Gross about the world she was steeped in growing up. Her new book, Live Laugh Love, critiques that culture’s emphasis on beauty, purity, positive thinking and submission to men. Also, Carolina Miranda reviews Secret Daughter, a new novel by Veronica Gonzalez Peña. Subscribe to our free weekly newsletter Follow us on Instagram Subscribe to our YouTube channel Explore the Fresh Air ArchivesSee pcm.adswizz.com for information about our collection and use of personal data for sponsorship and to manage your podcast sponsorship preferences.NPR Privacy Policy"
     },
     {
-      "id": "f5e9194c664d2c31",
+      "id": "eec6e38eaeab64b6",
       "title": "Rebecca Katz and Carlos Eduardo Espina: ICE Sh*t Is Still Happening",
       "show_name": "The Bulwark Daily",
       "network": "The Bulwark",
@@ -252,7 +282,7 @@
       "published_at": "2026-12-09T20:54:48Z",
       "score": 5,
       "link": "https://audioboom.com/posts/8990911",
-      "audio_url": "https://clrtpod.com/m/pscrb.fm/rss/p/prfx.byspotify.com/e/dts.podtrac.com/redirect.mp3/audioboom.com/posts/8990911.mp3?modified=1796850649&sid=5114286&source=rss",
+      "audio_url": "https://clrtpod.com/m/pscrb.fm/rss/p/prfx.byspotify.com/e/dts.podtrac.com/redirect.mp3/audioboom.com/posts/8990911.mp3?modified=1796876730&sid=5114286&source=rss",
       "audio_type": "audio/mpeg",
       "show_image_url": "https://audioboom.com/i/43772354.jpg",
       "description": "Masked federal goons are still acting like we live in a Latin American dictatorship. A San Antonio handyman was shot by an ICE agent who said he meant to use his taser; and in Colorado Springs,...",
@@ -334,6 +364,21 @@
       "description_full": "Laurie Anderson is a legend in many different worlds. She's an artist whose work has shown in big museums and internationally renowned galleries. She's a musician that plays the violin. In the '80s, she was also kind of a pop star. Her latest work is a book: The Weather and Other Stories chronicles her career and work which spans more than 50 years. Laurie joins us to talk about the new book, stumbling into pop stardom, and her complicated relationship with her mother. See pcm.adswizz.com for information about our collection and use of personal data for sponsorship and to manage your podcast sponsorship preferences.NPR Privacy Policy"
     },
     {
+      "id": "771603f6c0a4c33c",
+      "title": "Audiobook Mixtape 4: Gift Ideas from the Ologists’ Brains",
+      "show_name": "Ologies with Alie Ward",
+      "network": "Independent",
+      "category": "Science",
+      "published_at": "2026-12-10T19:28:03Z",
+      "score": 4,
+      "link": "https://www.siriusxm.com",
+      "audio_url": "https://mgln.ai/e/2/pdst.fm/e/dts.podtrac.com/redirect.mp3/stitcher.simplecastaudio.com/89060b63-e603-4297-b6e8-5a654e50244e/episodes/432af695-55af-4f21-9f55-9a8c561350fe/audio/128/default.mp3?aid=rss_feed&awCollectionId=89060b63-e603-4297-b6e8-5a654e50244e&awEpisodeId=432af695-55af-4f21-9f55-9a8c561350fe&feed=FO6kxYGj",
+      "audio_type": "audio/mpeg",
+      "show_image_url": "https://image.simplecastcdn.com/images/89060b63-e603-4297-b6e8-5a654e50244e/f9713c33-7eca-4512-8d96-7a668e274cb2/3000x3000/image.jpg?aid=rss_feed",
+      "description": "We love Ologies guests. We also love books. And during the holiday season, why give a gift card and a defeated shrug when you can give the gift of shocking, beautiful, quirky knowledge written by...",
+      "description_full": "We love Ologies guests. We also love books. And during the holiday season, why give a gift card and a defeated shrug when you can give the gift of shocking, beautiful, quirky knowledge written by your favorite guests? As we do every few years, here is a curated appetizer platter of books written by Ologists to go on your nightstand or under the tree. Tune in and start noticing the wilderness, eating off trees, tasting with your brain, wonderful worlds below the waterline, magic tricks, bush diets, pigeon affection, cat care, what it’s like to be an Imagineer, ancient burial scams, AI villains, how better dads change the world, and how it is medically necessary to have fun.\nAnd let this mixtape serve as a refresher of favorite episodes, a teaser for ones you haven’t heard, or just a gentle nudge toward a bookshop (or the link below to buy online)."
+    },
+    {
       "id": "6172d8d2b08d7d36",
       "title": "First Roman Space Telescope images + Backyard \"smart telescopes\"",
       "show_name": "Science Friday",
@@ -409,19 +454,19 @@
       "description_full": "Does talk about the economy make you feel hopeless? Confused? Or maybe just bored out of your mind?Economics can feel abstract, but it’s crucial to understanding the problems and behaviors of people in our country and abroad. So whether we’re talking about what causes inflation or how to navigate our employment crisis, is there a way to make that conversation accessible?That’s where economic educator and best selling author, Kyla Scanlon comes in. She’s the host of Vox’s Best of Luck, where she interviews guests who “have built careers out of detours, rejections and second choices.”Kyla joins the show to break down the economic concepts affecting our day-to-day lives and why financial nihilism — while not the only response — still might actually be a logical response to the times we’re living in.Best of Luck is a production of Vox. The first episode is out now, with new episodes releasing weekly on Tuesdays on Vox's YouTube channel, Apple Podcasts, Spotify, or wherever you get your podcasts. Follow on socials @bestofluckpodcast.Support public media with NPR+ and enjoy perks for over 25 podcasts like this one. This show’s perks include sponsor-free listening. Learn more at plus.npr.org.See pcm.adswizz.com for information about our collection and use of personal data for sponsorship and to manage your podcast sponsorship preferences.NPR Privacy Policy"
     },
     {
-      "id": "4f98f47407538094",
-      "title": "Adam Kinzinger LIVE: Looks Like a Criminal Conspiracy",
+      "id": "4dfea48b8f340d13",
+      "title": "Jane Coaston: Whatever, Major Loser",
       "show_name": "The Bulwark Daily",
       "network": "The Bulwark",
       "category": "Politics",
-      "published_at": "2026-12-03T22:37:02Z",
-      "score": 4,
-      "link": "https://audioboom.com/posts/8984605",
-      "audio_url": "https://clrtpod.com/m/pscrb.fm/rss/p/prfx.byspotify.com/e/dts.podtrac.com/redirect.mp3/audioboom.com/posts/8984605.mp3?modified=1796392655&sid=5114286&source=rss",
+      "published_at": "2026-12-10T21:41:32Z",
+      "score": 3,
+      "link": "https://audioboom.com/posts/8991390",
+      "audio_url": "https://clrtpod.com/m/pscrb.fm/rss/p/prfx.byspotify.com/e/dts.podtrac.com/redirect.mp3/audioboom.com/posts/8991390.mp3?modified=1796938999&sid=5114286&source=rss",
       "audio_type": "audio/mpeg",
       "show_image_url": "https://audioboom.com/i/43772354.jpg",
-      "description": "The so-called “genius” Jensen Huang played it super dumb before the Senate Banking Committee, including when he said he couldn’t recall whether Trump holds shares in Nvidia—and when he claimed he...",
-      "description_full": "The so-called “genius” Jensen Huang played it super dumb before the Senate Banking Committee, including when he said he couldn’t recall whether Trump holds shares in Nvidia—and when he claimed he didn’t ‘understand’ that his security clearance legally required him to tell the government about his relationship with a Chinese national. Meanwhile, Republicans have backed off their Jensen-stan schtick, and Lutnick is looking like the fall guy. Plus: Vance has compromised his soul so much he’s unrecognizable, Kinzinger’s hometown went blue, Jim Jordan is a strange choice for minority leader, and judgy Meghan McCain should shut the hell up. Adam Kinzinger joins Tim Miller for a live show.show notes:\nKinzinger on his hometown turning blue\nKinzinger on the Freedom Caucus\nPhoto of Huang’s notes about being more careful\nThe Bulwark store"
+      "description": "Marco Rubio is getting ready to pretend he never supported Trump’s policies, but he’s not going to get away with it. The resistance is alive and well—and that includes Rubio’s makeup artist, who...",
+      "description_full": "Marco Rubio is getting ready to pretend he never supported Trump’s policies, but he’s not going to get away with it. The resistance is alive and well—and that includes Rubio’s makeup artist, who beclowned his face for his year-end press conference. Speaking of losers, Bill Cassidy somehow thinks his post-Jan. 6 impeachment vote cancels out his failure to stand up to Trump 2.0; and Joni Ernst says Hegseth has done a terrible job but she’s not demanding his ouster from the Pentagon. Plus: Trump got his big boy fake badge from the FBI, Natalie Harp is a fake cancer survivor, Ossoff gave a new response about 2028, Mitch McConnell is destroying the consumable hemp industry, MAGA has too many Nazis who are horny for losers, and Jane and Tim offer a passionate defense of the NIL era. Jane Coaston join Tim Miller.show notes:\nJane's pod, \"What A Day\"\nNY mag on Natalie’s medical history not adding up\nFor audio listeners: video of Marco’s makeup job\nTim’s ‘Take’ with Bill on the Rubio presser\nJoni Ernst’s WSJ interview \nTMZ interview with Jon Ossoff\nPolitico story on a young Republican in a Nazi uniform\nTix for Bulwark LIVE in Biloxi on Jan. 8 go on sale Friday\nFollow “Reporter and the Spy” on Apple Podcasts, on Spotify, on YouTube, orwherever you get your podcasts\n\nThe Bulwark store\nGet 20% off when you go to trustandwill.com/BULWARK\n\nAdditional $5 off at https://auraframes.com/pdp/THEBULWARK. Promo CodeTHEBULWARK\nGet 15% off OneSkin with the code BULWARK at https://www.oneskin.co/BULWARK#oneskinpod"
     },
     {
       "id": "ba3910bb0e8c2be8",
@@ -677,6 +722,21 @@
       "show_image_url": "https://media.npr.org/assets/img/2024/03/25/the-indicator_2024_sq-121249a297878ab2327b321c997ab870300ec659.jpg?s=1400&c=66&f=jpg",
       "description": "Grand Theft Auto, the video game once criticized for its violent and misogynistic themes, is now getting attention for the opposite reason. Could the latest installment of Rockstar’s popular crime...",
       "description_full": "Grand Theft Auto, the video game once criticized for its violent and misogynistic themes, is now getting attention for the opposite reason. Could the latest installment of Rockstar’s popular crime simulator actually inspire men to do more household chores? One economist hopes so.Fact checking by Sierra Juarez.Read more about Corinne Low’s research and her book, Having It All, on her website.Your Next Listen –We got this economics podcast before GTA VI–Over 2,000 episodes in our archive on the NPR AppConnect with The Indicator from Planet Money–The Indicator newsletter — a weekly roundup of news, ideas and staff picks. –Instagram, TikTok and YouTube –Find the Planet Money book –Find the Planet Money game, Sell Me A Sasquatch, and other merch at the NPR Shop!Support public media by subscribing to NPR+ and enjoy perks for over 25 podcasts like this one. This show’s perks include sponsor-free listening. Learn more at plus.npr.org.See pcm.adswizz.com for information about our collection and use of personal data for sponsorship and to manage your podcast sponsorship preferences.NPR Privacy Policy"
+    },
+    {
+      "id": "1a686bcc2331f6e6",
+      "title": "\"This Is Our World\" (w/ Owen Thiele)",
+      "show_name": "Las Culturistas with Matt Rogers and Bowen Yang",
+      "network": "Independent",
+      "category": "Entertainment",
+      "published_at": "2026-12-09T12:00:00Z",
+      "score": 1,
+      "link": "https://omny.fm/shows/las-culturistas-with-matt-rogers-and-bowen-yang/this-is-our-world-w-owen-thiele",
+      "audio_url": "https://podtrac.com/pts/redirect.mp3/pscrb.fm/rss/p/traffic.omny.fm/d/clips/e73c998e-6e60-432f-8610-ae210140c5b1/f6816727-c503-47ac-a7ac-ae2700391b1e/929a2efb-801b-428f-a12c-b514012d37d7/audio.mp3?utm_source=Podcast&in_playlist=935c500f-8bb0-436b-ba7f-ae2700391b49",
+      "audio_type": "audio/mpeg",
+      "show_image_url": "https://www.omnycontent.com/d/programs/e73c998e-6e60-432f-8610-ae210140c5b1/f6816727-c503-47ac-a7ac-ae2700391b1e/image.jpg?t=1794944259&size=Large",
+      "description": "Matt + Bow welcome their biological child Owen Thiele to the podcast to embody what it means to be Gay Guys Talking. And boy oh boy do they talk about all KINDS of stuff, such as still having a...",
+      "description_full": "Matt + Bow welcome their biological child Owen Thiele to the podcast to embody what it means to be Gay Guys Talking. And boy oh boy do they talk about all KINDS of stuff, such as still having a pediatrician as an adult(s… now streaming!), dropping out of NYU to be a pop star while still residing in the NYU dorms, and the importance of Brandy as Cinderella and “vocal bible”. Welcome to our World! Enjoy the view :)See omnystudio.com/listener for privacy information."
     },
     {
       "id": "1491f77b625ced6e",
@@ -949,21 +1009,6 @@
       "description_full": "The Rubik’s Cube was created in 1974 by Hungarian inventor Erno Rubik. The 3D puzzle has captured the imagination of countless students around the world, and inspired all kinds of speed cubing events. But no matter the cube, the process of solving one involves mathematics – specifically algorithms. Roman Chavez loved Rubik’s Cubes so much, he founded the Jr. Oakland Cubers in high school. Now a mathematics student at Cornell University, Roman talks to Short Wave host Emily Kwong about what life lessons he’s learned from the cube. If you liked this episode, check out our episode on how AI is changing math. Interested in more real world math? Email us your question at shortwave@npr.org.Support public media with NPR+ and enjoy perks for over 25 podcasts like this one. This show’s perks include sponsor-free listening. Learn more at plus.npr.org.See pcm.adswizz.com for information about our collection and use of personal data for sponsorship and to manage your podcast sponsorship preferences.NPR Privacy Policy"
     },
     {
-      "id": "7d1f2919ca4cede6",
-      "title": "Paul McCartney",
-      "show_name": "Fresh Air",
-      "network": "NPR",
-      "category": "Art",
-      "published_at": "2026-12-03T18:55:18Z",
-      "score": 1,
-      "link": "https://www.npr.org/2026/12/03/nx-s1-6063557/paul-mccartney",
-      "audio_url": "https://prfx.byspotify.com/e/play.podtrac.com/npr-381444908/npr.simplecastaudio.com/49850946-31c1-4953-8129-0d718420c400/episodes/fce311f7-72aa-4097-a507-916fb2b16119/audio/128/default.mp3?awCollectionId=49850946-31c1-4953-8129-0d718420c400&awEpisodeId=fce311f7-72aa-4097-a507-916fb2b16119&feed=jBsBZBHh&t=podcast&e=nx-s1-6063557&p=381444908&d=2806&size=44908108",
-      "audio_type": "audio/mpeg",
-      "show_image_url": "https://media.npr.org/assets/img/2022/09/23/fresh-air_tile_npr-network-01_sq-9b42f217746df08ce5a26c500024dd979ff94178.jpg?s=1400&c=66&f=jpg",
-      "description": "Recorded from a live event in New York City, McCartney spoke with Terry Gross about his childhood in postwar Liverpool, songs that came to him in dreams, and living on a farm after the Beatles...",
-      "description_full": "Recorded from a live event in New York City, McCartney spoke with Terry Gross about his childhood in postwar Liverpool, songs that came to him in dreams, and living on a farm after the Beatles break-up. This conversation was a special event celebrating Terry Gross’s 50 years with Fresh Air, made possible through the generous support of Signature Sponsor Capital One and Gold Sponsor BritBox.Subscribe to our free weekly newsletter Follow us on Instagram Subscribe to our YouTube channel Check out the Fresh Air ArchivesSee pcm.adswizz.com for information about our collection and use of personal data for sponsorship and to manage your podcast sponsorship preferences.NPR Privacy Policy"
-    },
-    {
       "id": "08041f082d9130a8",
       "title": "Two Slipperies and a Zapper, with Eliza Skinner",
       "show_name": "Jordan, Jesse, Go!",
@@ -992,21 +1037,6 @@
       "show_image_url": "https://image.simplecastcdn.com/images/a653f249-c3f5-443b-8b70-791322de51f0/e017ab47-203a-462a-af11-8462b2ee78ea/3000x3000/jjho-apple-podcast-logo.jpg?aid=rss_feed",
       "description": "Should we be letting spiders inside for the winter???",
       "description_full": "Should we be letting spiders inside for the winter???"
-    },
-    {
-      "id": "1a686bcc2331f6e6",
-      "title": "\"This Is Our World\" (w/ Owen Thiele)",
-      "show_name": "Las Culturistas with Matt Rogers and Bowen Yang",
-      "network": "Independent",
-      "category": "Entertainment",
-      "published_at": "2026-12-09T12:00:00Z",
-      "score": 0,
-      "link": "https://omny.fm/shows/las-culturistas-with-matt-rogers-and-bowen-yang/this-is-our-world-w-owen-thiele",
-      "audio_url": "https://podtrac.com/pts/redirect.mp3/pscrb.fm/rss/p/traffic.omny.fm/d/clips/e73c998e-6e60-432f-8610-ae210140c5b1/f6816727-c503-47ac-a7ac-ae2700391b1e/929a2efb-801b-428f-a12c-b514012d37d7/audio.mp3?utm_source=Podcast&in_playlist=935c500f-8bb0-436b-ba7f-ae2700391b49",
-      "audio_type": "audio/mpeg",
-      "show_image_url": "https://www.omnycontent.com/d/programs/e73c998e-6e60-432f-8610-ae210140c5b1/f6816727-c503-47ac-a7ac-ae2700391b1e/image.jpg?t=1794944259&size=Large",
-      "description": "See omnystudio.com/listener for privacy information.",
-      "description_full": "See omnystudio.com/listener for privacy information."
     },
     {
       "id": "8f814b69260889eb",
@@ -1174,21 +1204,6 @@
       "description_full": "Scientists found a magic touch that could help dying corals recover. Plus, what can we learn from the resilient coral of New England?"
     },
     {
-      "id": "e766a9c688f6acf4",
-      "title": "El Niño Is Here, and It’s Brutal",
-      "show_name": "The Daily",
-      "network": "NY Times",
-      "category": "Politics",
-      "published_at": "2026-12-07T10:45:59Z",
-      "score": 0,
-      "link": "https://www.nytimes.com/the-daily",
-      "audio_url": "https://dts.podtrac.com/redirect.mp3/pdst.fm/e/pfx.vpixl.com/6qj4J/pscrb.fm/rss/p/tracking.swap.fm/track/4jdbJYYRKqK96EGqOzQb/nyt.simplecastaudio.com/03d8b493-87fc-4bd1-931f-8a8e9b945d8a/episodes/8e2f0992-9e21-4b32-a5c1-7c9bdd139daf/audio/128/default.mp3?aid=rss_feed&awCollectionId=03d8b493-87fc-4bd1-931f-8a8e9b945d8a&awEpisodeId=8e2f0992-9e21-4b32-a5c1-7c9bdd139daf&feed=Sl5CSM3S",
-      "audio_type": "audio/mpeg",
-      "show_image_url": "https://image.simplecastcdn.com/images/7f2f4c05-9c2f-4deb-82b7-b538062bc22d/73549bf1-94b3-40ff-8aeb-b4054848ec1b/3000x3000/the-daily-album-art-original.jpg?aid=rss_feed",
-      "description": "The weather phenomenon is having far-reaching impacts on areas as varied as clothing sales and the seafood industry.",
-      "description_full": "The weather phenomenon is having far-reaching impacts on areas as varied as clothing sales and the seafood industry."
-    },
-    {
       "id": "fdeca7c32e103572",
       "title": "Math’s most famous problem, solved with AI. Now what?",
       "show_name": "Unexplainable",
@@ -1340,7 +1355,7 @@
     },
     {
       "id": "fc118bf4a90614d2",
-      "title": "Bing Gordon on the Gamification of Everything",
+      "title": "Bing Gordon on the Gamification of Everything (Correct)",
       "show_name": "Odd Lots",
       "network": "Bloomberg",
       "category": "Finance/Economics",
@@ -1351,7 +1366,7 @@
       "audio_type": "audio/mpeg",
       "show_image_url": "https://www.omnycontent.com/d/playlist/e73c998e-6e60-432f-8610-ae210140c5b1/8a94442e-5a74-4fa2-8b8d-ae27003a8d6b/982f5071-765c-403d-969d-ae27003a8d83/image.jpg?t=1681322812&size=Large",
       "description": "The games Electronic Arts released during Bing Gordon's tenure as chief creative officer are pretty legendary — The Sims and Madden to name just two. Gordon believes video games have a lot to teach...",
-      "description_full": "The games Electronic Arts released during Bing Gordon's tenure as chief creative officer are pretty legendary — The Sims and Madden to name just two. Gordon believes video games have a lot to teach us about life and business, and today he talks to us about his long career in video game development and how it influenced his later career as a venture capitalist (at Kleiner Perkins) and even helped him come up with what is likely his most famous idea — Amazon Prime. We also talk about how AI will reshape the gaming industry and his new book Everybody Wins: What Games Teach Us About Making Products People Love. Read more:Rockstar Employees Rejected Union Over 'GTA VI' Bonuses, Tensions With Organizers, Bad TimingAmazon, Google Play the Long Game in Vying for Nvidia’s AI Chip Business Only http://Bloomberg.com subscribers can get the Odd Lots newsletter in their inbox each week, plus unlimited access to the site and app. Subscribe at  bloomberg.com/subscriptions/oddlots Subscribe to the Odd Lots NewsletterJoin the conversation: discord.gg/oddlotsSee omnystudio.com/listener for privacy information."
+      "description_full": "The games Electronic Arts released during Bing Gordon's tenure as chief creative officer are pretty legendary — The Sims and Madden to name just two. Gordon believes video games have a lot to teach us about life and business, and today he talks to us about his long career in video game development and how it influenced his later career as a venture capitalist (at Kleiner Perkins) and even helped him come up with what is likely his most famous idea — Amazon Prime. We also talk about how AI will reshape the gaming industry and his new book Everybody Wins: What Games Teach Us About Making Products People Love. Read more:Rockstar Employees Rejected Union Over 'GTA VI' Bonuses, Tensions With Organizers, Bad TimingAmazon, Google Play the Long Game in Vying for Nvidia’s AI Chip Business Only http://Bloomberg.com subscribers can get the Odd Lots newsletter in their inbox each week, plus unlimited access to the site and app. Subscribe at  bloomberg.com/subscriptions/oddlots Subscribe to the Odd Lots NewsletterJoin the conversation: discord.gg/oddlots (Corrects episode by updating Bing Gordon’s former role at Electronic Arts)See omnystudio.com/listener for privacy information."
     },
     {
       "id": "746e3aed53230151",
