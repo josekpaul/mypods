@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-11T11:57:35.833633Z",
+  "generated_at": "2026-12-12T03:58:22.781628Z",
   "lookback_days": 7,
-  "episode_count": 93,
+  "episode_count": 89,
   "episodes": [
     {
       "id": "e6e989fdeca1add6",
@@ -17,6 +17,21 @@
       "show_image_url": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/3000x3000+0+0/resize/1400/quality/66/format/jpg/?url=http%3A%2F%2Fnpr-brightspot.s3.amazonaws.com%2Faf%2F5e%2Fcce9847a4c6293486671ce4e36c0%2Fnpr-music-podcast-feed-tile.png",
       "description": "We count down the top 10 songs of the year, selected and ranked by the NPR Music team.View the complete list of 50 ranked songs from NPR Music, along with our list of the 26 best albums of the...",
       "description_full": "We count down the top 10 songs of the year, selected and ranked by the NPR Music team.View the complete list of 50 ranked songs from NPR Music, along with our list of the 26 best albums of the year.Tell us what you think with a review on Apple or Spotify wherever you listen to podcasts.Questions, comments, suggestions or feedback of any kind always welcome: allsongs@npr.orgSupport public media with NPR+ and enjoy perks for over 25 podcasts like this one. This show’s perks include bonus episodes and sponsor-free listening. Learn more at plus.npr.org.See pcm.adswizz.com for information about our collection and use of personal data for sponsorship and to manage your podcast sponsorship preferences.NPR Privacy Policy"
+    },
+    {
+      "id": "ca7f0df51701d722",
+      "title": "Third-country deportations examined at Supreme Court",
+      "show_name": "The NPR Politics Podcast",
+      "network": "NPR",
+      "category": "Politics",
+      "published_at": "2026-12-11T21:01:18Z",
+      "score": 10,
+      "link": "https://www.npr.org/2026/12/11/nx-s1-6073056/third-country-deportations-examined-at-supreme-court",
+      "audio_url": "https://prfx.byspotify.com/e/play.podtrac.com/npr-510310/npr.simplecastaudio.com/81c2d960-75d6-4dba-9f07-0bfade0db7ce/episodes/68ffc5bf-d9b4-452e-8d7b-d10ac4731709/audio/128/default.mp3?awCollectionId=81c2d960-75d6-4dba-9f07-0bfade0db7ce&awEpisodeId=68ffc5bf-d9b4-452e-8d7b-d10ac4731709&feed=iDPaKWvZ&t=podcast&e=nx-s1-6073056&p=510310&d=1688&size=27009820",
+      "audio_type": "audio/mpeg",
+      "show_image_url": "https://media.npr.org/assets/img/2024/01/11/podcast-politics_2023_update1_sq-eaabdbd6adb312e163cb96909efd902cc2e9e004.jpg?s=1400&c=66&f=jpg",
+      "description": "The Supreme Court heard oral arguments challenging the third-country deportation policy that allows the federal government to deport people to countries where they have no ties. We look at the case...",
+      "description_full": "The Supreme Court heard oral arguments challenging the third-country deportation policy that allows the federal government to deport people to countries where they have no ties. We look at the case and what's at stake.Then, the U.S.-China relationship will be under the microscope at the G20 summit next week and as Howard Lutnick, the commerce secretary, testifies before Congress about the NVIDIA scandal.This episode: voting correspondent Miles Parks, justice & Supreme Court correspondent Carrie Johnson, White House correspondent Emily Feng, and senior national political correspondent Mara Liasson.This podcast was produced and edited by Casey Morell and Bria Suggs.Our executive producer is Muthoni Muturi.Support public media with NPR+ and enjoy perks for over 25 podcasts like this one. This show’s perks include bonus episodes and sponsor-free listening. Learn more at plus.npr.org.See pcm.adswizz.com for information about our collection and use of personal data for sponsorship and to manage your podcast sponsorship preferences.NPR Privacy Policy"
     },
     {
       "id": "2b5c0bb5c8e648c0",
@@ -289,6 +304,21 @@
       "description_full": "Alexandria Ocasio-Cortez’s announcement that she’s running for Senate in 2028 opens the door for others on the left to jump into the presidential race. Tim hopes those potential progressives exhibit the kind of pragmatism that AOC has shown by speaking to moderates. Then: Tim speaks with journalist Kevin Roose about how officials at the country’s top AI labs are genuinely freaked out about the risks of an AI doomsday. And they’re nearly begging leaders in Washington to impose real regulation and a slowdown. There is no “kill switch.” Kevin Roose joins Tim Miller as part of a stepped-up effort on The Bulwark Daily to cover AI and the risks it poses to our society and our democracy.show notes:\nKevin's latest book, \"The AGI Chronicles: The Inside Story of the Race to Create an Artificial Superintelligence\"\n“Machine Gods” podcast, hosted by Kevin and Casey Newton\nJVL’s ‘Triad’ on Huangageddon\nDan Selsam’s statement on AI risks, referenced by Tim\n“The Making of the Atomic Bomb,” by Richard Rhodes\nTix for the live show in Biloxi on Jan. 8 go on sale Friday\nTNL is LIVE tonight at 7pm ET on YouTube and Substack\n\nFollow “Reporter and the Spy” on Apple Podcasts, on Spotify, on YouTube, orwherever you get your podcasts\n\nThe Bulwark store\nAdditional $5 off at https://auraframes.com/pdp/THEBULWARK. Promo CodeTHEBULWARK\nGet 20% off your DeleteMe plan when you go tojoindeleteme.com/BULWARK and use promo code BULWARK at checkout."
     },
     {
+      "id": "cdd0c6dcef132766",
+      "title": "Bob Kagan: Was Kash Patel Running an Errand for Trump?",
+      "show_name": "The Bulwark Daily",
+      "network": "The Bulwark",
+      "category": "Politics",
+      "published_at": "2026-12-11T20:21:07Z",
+      "score": 5,
+      "link": "https://audioboom.com/posts/8991742",
+      "audio_url": "https://clrtpod.com/m/pscrb.fm/rss/p/prfx.byspotify.com/e/dts.podtrac.com/redirect.mp3/audioboom.com/posts/8991742.mp3?modified=1797021225&sid=5114286&source=rss",
+      "audio_type": "audio/mpeg",
+      "show_image_url": "https://audioboom.com/i/43772354.jpg",
+      "description": "Patel’s mysterious trip to Russia may have been to receive a message from Putin to pass on to Trump. Kagan speculates—and European leaders fear—that the Russian president is planning a strike on a...",
+      "description_full": "Patel’s mysterious trip to Russia may have been to receive a message from Putin to pass on to Trump. Kagan speculates—and European leaders fear—that the Russian president is planning a strike on a NATO ally to test America’s resolve. After all, Putin has been fabricating claims that France and Britain are supposedly gearing up to attack Russia. Meanwhile, the administration keeps pretending it hasn’t lost the war in Iran. Plus: Trump has shown complete appeasement toward China, Israel has a new (shaky?) ruling coalition, and while America has saved its democracy, we are now living in a more dangerous world.Bob Kagan joins Tim Miller for the weekend pod.show notes:\nBill in \"Morning Shots\" on Jensen Huang's fake naivete\nBob's book, \"Rebellion\"\nPunchbowl story on Lutnick that Tim referenced\nBob's Atlantic piece on NATO's Mark Rutte\nFollow “Reporter and the Spy” on Apple Podcasts, on Spotify, on YouTube, orwherever you get your podcasts\nThe Bulwark store — the hats are back in stock!\n\nTix for Bulwark LIVE in Biloxi on Jan. 8 go on sale NOW. We’re bring the whole gang to Biloxi to celebrate the blue tsunami. Come hang with me, Sarah, JVL and Sam in Mississippi."
+    },
+    {
       "id": "26ec5daad9713ce2",
       "title": "The ‘Secret History’ of White Christian Women",
       "show_name": "Fresh Air",
@@ -409,36 +439,6 @@
       "description_full": "NASA has unveiled stunning images from the Roman Space Telescope. Plus, small \"smart telescopes\" let anyone capture images of deep space."
     },
     {
-      "id": "1e8db539ddc6eb50",
-      "title": "Senators grill Huang; SCOTUS talks about guns",
-      "show_name": "The NPR Politics Podcast",
-      "network": "NPR",
-      "category": "Politics",
-      "published_at": "2026-12-04T21:09:44Z",
-      "score": 4,
-      "link": "https://www.npr.org/2026/12/04/nx-s1-6064838/senators-grill-huang-scotus-talks-about-guns",
-      "audio_url": "https://prfx.byspotify.com/e/play.podtrac.com/npr-510310/npr.simplecastaudio.com/81c2d960-75d6-4dba-9f07-0bfade0db7ce/episodes/b7c62f7c-6b89-44cb-a685-8a304e74e870/audio/128/default.mp3?awCollectionId=81c2d960-75d6-4dba-9f07-0bfade0db7ce&awEpisodeId=b7c62f7c-6b89-44cb-a685-8a304e74e870&feed=iDPaKWvZ&t=podcast&e=nx-s1-6064838&p=510310&d=1820&size=29135142",
-      "audio_type": "audio/mpeg",
-      "show_image_url": "https://media.npr.org/assets/img/2024/01/11/podcast-politics_2023_update1_sq-eaabdbd6adb312e163cb96909efd902cc2e9e004.jpg?s=1400&c=66&f=jpg",
-      "description": "Embattled NVIDIA CEO Jensen Huang faced tough bipartisan questioning from senators this week as they continue to investigate how AI chips his company makes ended up in China and elsewhere. We discuss...",
-      "description_full": "Embattled NVIDIA CEO Jensen Huang faced tough bipartisan questioning from senators this week as they continue to investigate how AI chips his company makes ended up in China and elsewhere. We discuss what happened.Then, the Supreme Court heard oral arguments on whether assault-style rifles can be banned at the local and state levels. We break down the arguments.And, as usual on Fridays, Can't Let It Go.This episode: voting correspondent Miles Parks, senior national political correspondent Tamara Keith, technology correspondent John Ruwitch, justice & Supreme Court correspondent Carrie Johnson, and political reporter Elena Moore.This podcast was produced and edited by Casey Morell and Bria Suggs.Our executive producer is Muthoni Muturi.Support public media with NPR+ and enjoy perks for over 25 podcasts like this one. This show’s perks include bonus episodes and sponsor-free listening. Learn more at plus.npr.org.See pcm.adswizz.com for information about our collection and use of personal data for sponsorship and to manage your podcast sponsorship preferences.NPR Privacy Policy"
-    },
-    {
-      "id": "36cded114918ff0d",
-      "title": "Guy Cecil: Rejecting a Theology of Hate",
-      "show_name": "The Bulwark Daily",
-      "network": "The Bulwark",
-      "category": "Politics",
-      "published_at": "2026-12-04T20:13:32Z",
-      "score": 4,
-      "link": "https://audioboom.com/posts/8985697",
-      "audio_url": "https://clrtpod.com/m/pscrb.fm/rss/p/prfx.byspotify.com/e/dts.podtrac.com/redirect.mp3/audioboom.com/posts/8985697.mp3?modified=1796415673&sid=5114286&source=rss",
-      "audio_type": "audio/mpeg",
-      "show_image_url": "https://audioboom.com/i/43772354.jpg",
-      "description": "The crop of Democratic candidates who centered their faith and their values as their origin story successfully deflected Republican attacks and showed culturally conservative voters that the...",
-      "description_full": "The crop of Democratic candidates who centered their faith and their values as their origin story successfully deflected Republican attacks and showed culturally conservative voters that the religious left can offer a better alternative to the faith-centered hate of many MAGA political leaders. Cecil, who advised Adam Hamilton, tells Tim that the success of the incoming senator’s campaign—along with Talarico’s, Colom’s, and Rob Sand’s—shows how even nonreligious candidates should talk to voters. Plus: Elon and Trump’s super PAC wasted almost a billion dollars on the midterms, Haley Stevens was one of Schumer’s biggest misses, Gavin needs to learn the difference between criticism and cancellation, and apologies for wretched visions of Ralph Reed in a very tiny swimsuit.Democratic strategist Guy Cecil joins Tim Miller for the weekend pod.show notes:\nThis week’s episode of “The Next Level”\nThe Bulwark store"
-    },
-    {
       "id": "0661d42409b2dbdc",
       "title": "The Chips at the Center of Everything",
       "show_name": "Hard Fork",
@@ -455,7 +455,7 @@
     },
     {
       "id": "87e2dc7a02baf7ea",
-      "title": "The Supreme Court Weighs In on Third-Country Deportations",
+      "title": "A Supreme Court Showdown on Deportations",
       "show_name": "The Daily",
       "network": "NY Times",
       "category": "Politics",
@@ -559,6 +559,21 @@
       "description_full": "Data whiz David Shor of Blue Rose Research joins Dan to break down what powered the Democrats’ biggest win since Watergate and why the party must stay laser-focused on affordability. They also cover the importance of message discipline across the ideological spectrum, why polling accuracy is no longer a given, and what’s made voters more open than ever to big policy swings. Finally, they dig into AI—an issue that is fast becoming a lightning rod for voters just in time for 2028.Hate listening to ads? Become a Friends of the Pod subscriber for ad-free episodes of Pod Save America, Pod Save the World, Lovett or Leave It, Runaway Country, Offline with Jon Favreau, and more—plus exclusive content, including bonus episodes of Pod Save America. Subscribe now at crooked.com/friends, on Apple Podcasts, or through the Pod Save America YouTube channel.You can request a transcript by emailing transcripts@crooked.com. Include the podcast name, episode title, and air date. Please allow 48 hours for delivery."
     },
     {
+      "id": "96d38738ec07550c",
+      "title": "\"Just Talking on a Golden Globe Nominated Podcast\" (w/ Matt + Bowen)",
+      "show_name": "Las Culturistas with Matt Rogers and Bowen Yang",
+      "network": "Independent",
+      "category": "Entertainment",
+      "published_at": "2026-12-11T12:00:00Z",
+      "score": 2,
+      "link": "https://omny.fm/shows/las-culturistas-with-matt-rogers-and-bowen-yang/just-talking-on-a-golden-globe-nominated-podcast-w-matt-bowen",
+      "audio_url": "https://podtrac.com/pts/redirect.mp3/pscrb.fm/rss/p/traffic.omny.fm/d/clips/e73c998e-6e60-432f-8610-ae210140c5b1/f6816727-c503-47ac-a7ac-ae2700391b1e/3e7f1d08-70e8-4ea2-9016-b51c01363352/audio.mp3?utm_source=Podcast&in_playlist=935c500f-8bb0-436b-ba7f-ae2700391b49",
+      "audio_type": "audio/mpeg",
+      "show_image_url": "https://www.omnycontent.com/d/programs/e73c998e-6e60-432f-8610-ae210140c5b1/f6816727-c503-47ac-a7ac-ae2700391b1e/image.jpg?t=1794944259&size=Large",
+      "description": "First time Golden Globe nominees Matt + Bowen join together for a culture catchup to discuss This American Life, AOC’s big 2028 announcement, Bowen’s Oh Mary/SNL combo of a weekend, “justice” on...",
+      "description_full": "First time Golden Globe nominees Matt + Bowen join together for a culture catchup to discuss This American Life, AOC’s big 2028 announcement, Bowen’s Oh Mary/SNL combo of a weekend, “justice” on social media, what Beyoncé’s plans for Act III may be, and the fact that they are… nominated for a Golden Globe. A real award show? What a concept.See omnystudio.com/listener for privacy information."
+    },
+    {
       "id": "93853ba1230e4ad1",
       "title": "SNEAK PEEK - To Be Watched: The Fugitive",
       "show_name": "Jordan, Jesse, Go!",
@@ -587,21 +602,6 @@
       "show_image_url": "https://media.npr.org/assets/img/2022/09/22/code-switch_tile_npr-network-01_sq-d238b5cbd3882f82ea3253c4facbe1f6fc9a78a1.jpg?s=1400&c=66&f=jpg",
       "description": "The horrific killing of Liang Jiecai, also known as Jacky Liang, has reignited conversations about about violence on the subways, Black criminality and tensions between the Asian and Black...",
       "description_full": "The horrific killing of Liang Jiecai, also known as Jacky Liang, has reignited conversations about about violence on the subways, Black criminality and tensions between the Asian and Black communities. Gene talks to Code Switch editor Leah Donnella about the complicated, and sometimes counterproductive ideas that have been re-upped in the wake of this death.Support public media with NPR+ and enjoy perks for over 25 podcasts like this one. This show’s perks include sponsor-free listening. Learn more at plus.npr.org.See pcm.adswizz.com for information about our collection and use of personal data for sponsorship and to manage your podcast sponsorship preferences.NPR Privacy Policy"
-    },
-    {
-      "id": "bdf020afa58b4e1a",
-      "title": "Quarter-zips and the policing of Black style",
-      "show_name": "Code Switch",
-      "network": "NPR",
-      "category": "Politics",
-      "published_at": "2026-12-11T08:00:00Z",
-      "score": 2,
-      "link": "https://www.npr.org/2026/12/11/nx-s1-6051582/quarter-zips-and-the-policing-of-black-style",
-      "audio_url": "https://prfx.byspotify.com/e/play.podtrac.com/npr-510312/npr.simplecastaudio.com/acf40eb5-ab43-4086-ae17-f1ef04b15913/episodes/ca494aa4-6e43-49d8-8d0c-2267a31f00a6/audio/128/default.mp3?awCollectionId=acf40eb5-ab43-4086-ae17-f1ef04b15913&awEpisodeId=ca494aa4-6e43-49d8-8d0c-2267a31f00a6&feed=KTjArdE7&t=podcast&e=nx-s1-6051582&p=510312&d=1016&size=16256588",
-      "audio_type": "audio/mpeg",
-      "show_image_url": "https://media.npr.org/assets/img/2022/09/22/code-switch_tile_npr-network-01_sq-d238b5cbd3882f82ea3253c4facbe1f6fc9a78a1.jpg?s=1400&c=66&f=jpg",
-      "description": "What does the humble, boring quarter-zip sweater have to do with respectability politics and Blackness? Apparently, a lot! When two young Black men on TikTok brought the quarter-zip into vogue for...",
-      "description_full": "What does the humble, boring quarter-zip sweater have to do with respectability politics and Blackness? Apparently, a lot! When two young Black men on TikTok brought the quarter-zip into vogue for young folks, they unknowingly waded into some very long-lived discourse on Black fashion and looking “respectable.” Today on the pod, we chop it up with Jonathan Square, professor of Black visual culture at Parsons School of Design, about Black fashion, and what’s happening more broadly to make this pretty plain sweater the “it” garment.This conversation originally aired on January 24, 2026.Support public media with NPR+ and enjoy perks for over 25 podcasts like this one. This show’s perks include sponsor-free listening. Learn more at plus.npr.org.See pcm.adswizz.com for information about our collection and use of personal data for sponsorship and to manage your podcast sponsorship preferences.NPR Privacy Policy"
     },
     {
       "id": "47210477012074af",
@@ -664,21 +664,6 @@
       "description_full": "In the late 1980s, two chemists from the University of Utah, Martin Fleischmann and Stanley Pons, called a press conference to announce they had found evidence of fusion in a simple tabletop that promised limitless, clean, cheap power. Months later, their results were unconfirmed and largely debunked. An early version of cold fusion, muon-catalyzed fusion, may never hold limitless energy, but it’s still stretching the boundaries of physics.On this episode of The Quanta Podcast, host Samir Patel speaks with writer George Musser on the graveyard of ideas that is cold fusion, from the controversy of its fraudulent past to its surprising applications in modern-day fusion research. This topic was covered in a recent story for Quanta Magazine.  Each week on The Quanta Podcast, Quanta Magazine editor-in-chief Samir Patel and Senior Editor Hannah Waters speak with the people behind the award-winning publication to navigate through some of the most important and mind-expanding questions in science and math."
     },
     {
-      "id": "7510d2d2522d9236",
-      "title": "The Secret Money Behind Trump’s D.C. Makeover",
-      "show_name": "The Daily",
-      "network": "NY Times",
-      "category": "Politics",
-      "published_at": "2026-12-08T10:46:14Z",
-      "score": 2,
-      "link": "https://www.nytimes.com/the-daily",
-      "audio_url": "https://dts.podtrac.com/redirect.mp3/pdst.fm/e/pfx.vpixl.com/6qj4J/pscrb.fm/rss/p/tracking.swap.fm/track/4jdbJYYRKqK96EGqOzQb/nyt.simplecastaudio.com/03d8b493-87fc-4bd1-931f-8a8e9b945d8a/episodes/b94d6a8e-cc04-4b96-8482-22193ba5b6dd/audio/128/default.mp3?aid=rss_feed&awCollectionId=03d8b493-87fc-4bd1-931f-8a8e9b945d8a&awEpisodeId=b94d6a8e-cc04-4b96-8482-22193ba5b6dd&feed=Sl5CSM3S",
-      "audio_type": "audio/mpeg",
-      "show_image_url": "https://image.simplecastcdn.com/images/7f2f4c05-9c2f-4deb-82b7-b538062bc22d/73549bf1-94b3-40ff-8aeb-b4054848ec1b/3000x3000/the-daily-album-art-original.jpg?aid=rss_feed",
-      "description": "Money paid by defendants to settle federal lawsuits, including $300 million from TikTok, has been funneled into President Trump’s pet projects in the capital.",
-      "description_full": "Money paid by defendants to settle federal lawsuits, including $300 million from TikTok, has been funneled into President Trump’s pet projects in the capital."
-    },
-    {
       "id": "39ddddd360373fbf",
       "title": "Pride and Prejudice",
       "show_name": "Pop Culture Happy Hour",
@@ -722,6 +707,36 @@
       "show_image_url": "https://media.npr.org/assets/img/2022/09/23/short-wave_tile_npr-network-01_sq-c268cdb6be92867b01c6ef7e65aed8d605525779.jpg?s=1400&c=66&f=jpg",
       "description": "Machine Gods is a new podcast from NPR about the people, ideas, and technology driving the AI revolution. Today we're sharing one their recent episodes. Hosts Kevin Roose and Casey Newton unpack a...",
       "description_full": "Machine Gods is a new podcast from NPR about the people, ideas, and technology driving the AI revolution. Today we're sharing one their recent episodes. Hosts Kevin Roose and Casey Newton unpack a leaked investor letter from Leopold Aschenbrenner's AI hedge fund Situational Awareness, which predicts superintelligence is coming in 2028. Then they share how they've been experimenting with personal AI agents, which seem pretty good at managing email but bad at buying concert tickets -- and really bad at betting Kevin's money on Kalshi. For more Machine Gods, follow the show on Apple, Spotify, YouTube, or wherever you watch or listen to podcasts. Short Wave returns with a new episode on Monday. Support public media with NPR+ and enjoy perks for over 25 podcasts like this one. This show’s perks include sponsor-free listening. Learn more at plus.npr.org.See pcm.adswizz.com for information about our collection and use of personal data for sponsorship and to manage your podcast sponsorship preferences.NPR Privacy Policy"
+    },
+    {
+      "id": "f49d80ddf80bce3f",
+      "title": "Beach houses are falling into the ocean. And you’re paying for it",
+      "show_name": "Planet Money",
+      "network": "NPR",
+      "category": "Finance/Economics",
+      "published_at": "2026-12-12T01:00:00Z",
+      "score": 1,
+      "link": "https://www.npr.org/2026/12/11/nx-s1-6076356/beach-houses-homes-collapse-sea-level-rise-fema-nfip",
+      "audio_url": "https://tracking.swap.fm/track/XvDEoI11TR00olTUO8US/prfx.byspotify.com/e/play.podtrac.com/npr-510289/npr.simplecastaudio.com/43b5acee-463e-4612-95ad-d2596d9dd337/episodes/c6216096-981f-435e-b58a-2a2cb2596c3b/audio/128/default.mp3?awCollectionId=43b5acee-463e-4612-95ad-d2596d9dd337&awEpisodeId=c6216096-981f-435e-b58a-2a2cb2596c3b&feed=hvWWWzRv&t=podcast&e=nx-s1-6076356&p=510289&d=1584&size=25347619",
+      "audio_type": "audio/mpeg",
+      "show_image_url": "https://media.npr.org/assets/img/2022/10/24/pm_new_tile_2022_sq-e543deddd0a46a98be481b46e6a72efa6b52236f.jpg?s=1400&c=66&f=jpg",
+      "description": "Over the past few years, beach houses on coastlines around the country have been falling into the sea, leaving behind floating debris fields and millions of dollars in clean up. So why are homeowners...",
+      "description_full": "Over the past few years, beach houses on coastlines around the country have been falling into the sea, leaving behind floating debris fields and millions of dollars in clean up. So why are homeowners letting them simply be taken by the ocean? And why are they so often filled with stuff? On today’s show, NPR's Rebecca Hersher digs into the upside-down world of FEMA flood insurance to understand the web of incentives pushing homeowners to let their homes collapse. And she uncovers an abandoned solution to this problem that lawmakers came up with decades ago. For more photos and to see videos of beach houses falling into the ocean, check out Rebecca’s original story: People's houses are collapsing into the ocean. FEMA gives them no other option Read:  - Our book: Planet Money: A Guide to the Economic Forces That Shape Your Life  - Our weekly longform Planet Money newsletter - Our weekly Indicator round-up newsletterFollow:  - Instagram - TikTok - YouTube - FacebookSupport public media with NPR+ and enjoy perks for over 25 podcasts like this one. This show’s perks include bonus episodes and sponsor-free listening. Learn more at plus.npr.org.This episode of Planet Money was hosted by Alexi Horowitz-Ghazi. It was produced by Sam Yellowhorse Kesler. It was edited by Jess Jiang. It was fact-checked by Sierra Juarez and engineered by Debbie Daughtry and Travis Hagan. Alex Goldmark is Planet Money's executive producer. See pcm.adswizz.com for information about our collection and use of personal data for sponsorship and to manage your podcast sponsorship preferences.NPR Privacy Policy"
+    },
+    {
+      "id": "0171da924b31ed7e",
+      "title": "Can the lessons of 1929 prevent another crash?",
+      "show_name": "Fresh Air",
+      "network": "NPR",
+      "category": "Art",
+      "published_at": "2026-12-11T18:00:01Z",
+      "score": 1,
+      "link": "https://www.npr.org/2026/12/11/nx-s1-6072042/can-the-lessons-of-1929-prevent-another-crash",
+      "audio_url": "https://prfx.byspotify.com/e/play.podtrac.com/npr-381444908/npr.simplecastaudio.com/49850946-31c1-4953-8129-0d718420c400/episodes/36c578b5-dfba-460e-b86e-1502296fdcdd/audio/128/default.mp3?awCollectionId=49850946-31c1-4953-8129-0d718420c400&awEpisodeId=36c578b5-dfba-460e-b86e-1502296fdcdd&feed=jBsBZBHh&t=podcast&e=nx-s1-6072042&p=381444908&d=2745&size=43923396",
+      "audio_type": "audio/mpeg",
+      "show_image_url": "https://media.npr.org/assets/img/2022/09/23/fresh-air_tile_npr-network-01_sq-9b42f217746df08ce5a26c500024dd979ff94178.jpg?s=1400&c=66&f=jpg",
+      "description": "Is the U.S. economy headed towared another crisis? Dave Davies talks with Andrew Ross Sorkin, who is an expert on financial calamities of the past—from the 1929 stock market crash to the 2008...",
+      "description_full": "Is the U.S. economy headed towared another crisis? Dave Davies talks with Andrew Ross Sorkin, who is an expert on financial calamities of the past—from the 1929 stock market crash to the 2008 meltdown. He says there are concerns about the impact of AI, crypto currency and shadowy investment firms operating outside the regulated banking system. How the nation fares, he says, depends much on the judgement, and perhaps financial interests of President Trump. “The entire business world now runs through one address: 1600 Pennsylvania Avenue, and to some degree through the prism of the whim of one individual.” Sorkin’s book, 1929, about the financial panic that led to the Great Depression is out in paperback.Also, jazz critic Martin Johnson reviews New American Symphonies, a new recording that he says is both current and vintage. Plus, our film critic Justin Chang shares his favorite films of 2026.  See pcm.adswizz.com for information about our collection and use of personal data for sponsorship and to manage your podcast sponsorship preferences.NPR Privacy Policy"
     },
     {
       "id": "8c53d5d91bd84315",
@@ -979,53 +994,23 @@
       "description_full": "After Gangs of New York closed out its Oscar season with a goose egg, Scorsese returned, with perhaps his most conventional Oscar play yet. 2004's The Aviator fared slightly better in terms of hardware - but what is its legacy? \"Hitmaker\" Timothy Simons returns to the pod to chat about Leo as Howard Hughes, Cate as Katharine Hepburn, and Marty as Oscar Bait Auteur this week. Plus, we're talking about Blackhat again (tangentially related), the extended Howard Hughes cinematic universe, and the excellence of Lydia Tar.Sign up for Check Book, the Blank Check newsletter featuring even more “real nerdy shit” to feed your pop culture obsession. Dossier excerpts, film biz AND burger reports, and even more exclusive content you won’t want to miss out on.Join our Patreon for franchise commentaries and bonus episodes.Follow us @blankcheckpod on Twitter, Instagram, Threads and Facebook!Buy some real nerdy merchConnect with other Blankies on our Reddit or DiscordFor anything else, check out BlankCheckPod.com Hosted on Acast. See acast.com/privacy for more information."
     },
     {
-      "id": "e429b4ae7aa7ffff",
-      "title": "Introducing: Existential with Josh Sharp",
-      "show_name": "Las Culturistas with Matt Rogers and Bowen Yang",
-      "network": "Independent",
-      "category": "Entertainment",
-      "published_at": "2026-12-05T05:00:00Z",
-      "score": 1,
-      "link": "https://omny.fm/shows/las-culturistas-with-matt-rogers-and-bowen-yang/introducing-existential-with-josh-sharp",
-      "audio_url": "https://podtrac.com/pts/redirect.mp3/pscrb.fm/rss/p/traffic.omny.fm/d/clips/e73c998e-6e60-432f-8610-ae210140c5b1/f6816727-c503-47ac-a7ac-ae2700391b1e/42875e55-8c07-4bc2-9b33-b51601447d72/audio.mp3?utm_source=Podcast&in_playlist=935c500f-8bb0-436b-ba7f-ae2700391b49",
+      "id": "6503848b40a5066d",
+      "title": "The Flight Before Christmas",
+      "show_name": "Radiolab",
+      "network": "WNYC Studios",
+      "category": "Science",
+      "published_at": "2026-12-11T15:00:00Z",
+      "score": 0,
+      "link": "https://www.radiolab.org",
+      "audio_url": "https://pscrb.fm/rss/p/mgln.ai/e/14/prfx.byspotify.com/e/dts.podtrac.com/pts/redirect.mp3/waaa.wnyc.org/758af4c0-a2c3-47ec-a2d8-05f41bfbde51/episodes/e81162ec-8536-43ec-a62a-70213593c903/audio/128/default.mp3?aid=rss_feed&awCollectionId=758af4c0-a2c3-47ec-a2d8-05f41bfbde51&awEpisodeId=e81162ec-8536-43ec-a62a-70213593c903&feed=EmVW7VGp",
       "audio_type": "audio/mpeg",
-      "show_image_url": "https://www.omnycontent.com/d/programs/e73c998e-6e60-432f-8610-ae210140c5b1/f6816727-c503-47ac-a7ac-ae2700391b1e/image.jpg?t=1794944259&size=Large",
-      "description": "Existential is a (mostly) comedy podcast hosted by Josh Sharp that gives its guests a safe space to get existential. A podcast where comedians and quantum physicists are equally welcome. A podcast...",
-      "description_full": "Existential is a (mostly) comedy podcast hosted by Josh Sharp that gives its guests a safe space to get existential. A podcast where comedians and quantum physicists are equally welcome. A podcast that hopes to make its smart guests dumber and its dumb guests smarter. A podcast equally concerned with the highbrow theories on existence and the ridiculous minutiae of being human.  Listen here and subscribe to Existential with Josh Sharp on the iHeartRadio app or wherever you get your podcasts!See omnystudio.com/listener for privacy information."
-    },
-    {
-      "id": "aa0f3577ba844fd6",
-      "title": "How Warren Buffett actually got rich",
-      "show_name": "Planet Money",
-      "network": "NPR",
-      "category": "Finance/Economics",
-      "published_at": "2026-12-04T22:35:02Z",
-      "score": 1,
-      "link": "https://www.npr.org/2026/12/04/nx-s1-6065758/warren-buffett-geico-berkshire-hathaway",
-      "audio_url": "https://tracking.swap.fm/track/XvDEoI11TR00olTUO8US/prfx.byspotify.com/e/play.podtrac.com/npr-510289/npr.simplecastaudio.com/43b5acee-463e-4612-95ad-d2596d9dd337/episodes/8d760491-6c16-48ff-9f59-e4a0f4359191/audio/128/default.mp3?awCollectionId=43b5acee-463e-4612-95ad-d2596d9dd337&awEpisodeId=8d760491-6c16-48ff-9f59-e4a0f4359191&feed=hvWWWzRv&t=podcast&e=nx-s1-6065758&p=510289&d=1218&size=19499116",
-      "audio_type": "audio/mpeg",
-      "show_image_url": "https://media.npr.org/assets/img/2022/10/24/pm_new_tile_2022_sq-e543deddd0a46a98be481b46e6a72efa6b52236f.jpg?s=1400&c=66&f=jpg",
-      "description": "Behind the Midwestern aphorisms, and love of Cherry Coke, Warren Buffett was a ruthless capitalist — maybe the most famous one of our age. Today on the show, we look at three of Buffett’s most...",
-      "description_full": "Behind the Midwestern aphorisms, and love of Cherry Coke, Warren Buffett was a ruthless capitalist — maybe the most famous one of our age. Today on the show, we look at three of Buffett’s most influential deals and what they can teach us about the way modern capitalism works. Read: Our book: Planet Money: A Guide to the Economic Forces That Shape Your Life Our weekly longform Planet Money newsletterOur weekly Indicator round-up newsletterFollow: InstagramTikTokYouTubeFacebookSupport public media with NPR+ and enjoy perks for over 25 podcasts like this one. This show’s perks include bonus episodes and sponsor-free listening. Learn more at plus.npr.org.This episode of Planet Money was produced by Emma Peaslee. It was edited by Marianne McCune. It was fact checked by Sierra Juarez with help from Vito Emanuel. Alex Goldmark is Planet Money’s executive producer. Music: NPR Source Audio  - \"Bang Bang Bumper Car,\" \"Groovin On Through,\" and \"Razor Blade Disco\"See pcm.adswizz.com for information about our collection and use of personal data for sponsorship and to manage your podcast sponsorship preferences.NPR Privacy Policy"
-    },
-    {
-      "id": "5cef9f22aaef58e5",
-      "title": "\"Gender Euphoria\" (w/ Matt + Bowen)",
-      "show_name": "Las Culturistas with Matt Rogers and Bowen Yang",
-      "network": "Independent",
-      "category": "Entertainment",
-      "published_at": "2026-12-04T12:00:00Z",
-      "score": 1,
-      "link": "https://omny.fm/shows/las-culturistas-with-matt-rogers-and-bowen-yang/gender-euphoria-w-matt-bowen",
-      "audio_url": "https://podtrac.com/pts/redirect.mp3/pscrb.fm/rss/p/traffic.omny.fm/d/clips/e73c998e-6e60-432f-8610-ae210140c5b1/f6816727-c503-47ac-a7ac-ae2700391b1e/3f848223-a18b-40c7-b513-b513013a14e6/audio.mp3?utm_source=Podcast&in_playlist=935c500f-8bb0-436b-ba7f-ae2700391b49",
-      "audio_type": "audio/mpeg",
-      "show_image_url": "https://www.omnycontent.com/d/programs/e73c998e-6e60-432f-8610-ae210140c5b1/f6816727-c503-47ac-a7ac-ae2700391b1e/image.jpg?t=1794944259&size=Large",
-      "description": "Matt + Bowen (briefly featuring Jared) hop on zoom for a lo-fi, good old fashioned culture catchup! GTA6 continues to dominate the cultch, as well as the lives of our hosts. Also, Da’Vine Joy...",
-      "description_full": "Matt + Bowen (briefly featuring Jared) hop on zoom for a lo-fi, good old fashioned culture catchup! GTA6 continues to dominate the cultch, as well as the lives of our hosts. Also, Da’Vine Joy Randolph announced as Bo’s Oh, Mary! successor, thoughts on Survivor’s Sharonda as a potential new All Time Great, and a countdown of the Top 5 best reality show Talking Heads of all time.See omnystudio.com/listener for privacy information."
+      "show_image_url": "https://image.simplecastcdn.com/images/2c9187d6-9dff-4257-bc55-469cf13afd48/60a2cfed-b8ca-460b-abb8-8ab0afb3fa8c/3000x3000/radiolab-showsquare-3000x3000.jpg?aid=rss_feed",
+      "description": "Tales of the endurance test that is flying on a commercial airliner with your fellow humans.",
+      "description_full": "Tales of the endurance test that is flying on a commercial airliner with your fellow humans."
     },
     {
       "id": "e41380c4f9152b2c",
-      "title": "How GTA 6 gamifies the mundane",
+      "title": "What goes into the open world of GTA 6?",
       "show_name": "Science Friday",
       "network": "WNYC Studios",
       "category": "Science",
@@ -1289,7 +1274,7 @@
       "link": "https://www.vox.com/unexplainable",
       "audio_url": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP2600412264.mp3",
       "audio_type": "audio/mpeg",
-      "show_image_url": "https://megaphone-images.spotifycdn.com/podcasts/bf04a680-6afe-11eb-a86a-3f07259749a3/image/d510ec950f9a501094c11003381fcedc.jpg?ixlib=rails-4.3.1&max-w=3000&max-h=3000&fit=crop&auto=format,compress",
+      "show_image_url": "https://megaphone-images.spotifycdn.com/podcasts/bf04a680-6afe-11eb-a86a-3f07259749a3/image/d510ec950f9a501094c11003381fcedc.jpg?max-w=3000&max-h=3000&fit=crop&auto=format,compress",
       "description": "In November, a mathematician at Anthropic used Claude to prove the Riemann hypothesis, arguably the hardest problem in math. This came after OpenAI agents solved the Navier-Stokes problem, another...",
       "description_full": "In November, a mathematician at Anthropic used Claude to prove the Riemann hypothesis, arguably the hardest problem in math. This came after OpenAI agents solved the Navier-Stokes problem, another mountaintop. But no one understands exactly how these solutions work. Where do mathematicians go from here?\n\nGuest: Joseph Howlett, senior reporter at Scientific American\n\n\n\nWatch Unexplainable on ⁠Netflix⁠!\n\nFor show transcripts, go to ⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠vox.com/unxtranscripts⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠\n\nFor more, go to ⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠vox.com/unexplainable\n\n⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠And please email us! ⁠⁠⁠⁠unexplainable@vox.com⁠⁠⁠⁠\n\nWe read every email.Support Unexplainable (and get ad-free episodes) by becoming a Vox Member today: ⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠vox.com/members⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠\n\nThank you!\nLearn more about your ad choices. Visit podcastchoices.com/adchoices"
     },
@@ -1352,51 +1337,6 @@
       "show_image_url": "https://assets.pippa.io/shows/695ead68a32e86d775858194/show-cover.jpg",
       "description": "This week: The NSA and the major tech companies issued an urgent warning about how A.I. is accelerating threats to cybersecurity. To help break down what they’re actually talking about and how...",
       "description_full": "This week: The NSA and the major tech companies issued an urgent warning about how A.I. is accelerating threats to cybersecurity. To help break down what they’re actually talking about and how worried we should be, Felix Salmon, Elizabeth Spiers, and Emily Peck are joined by Axios’ cybersecurity reporter Sam Sabin. Then, the hosts take a look at how legendary investor Warren Buffett was remembered in the press–and what will happen to all that money now that he’s gone. And finally, they discuss how the results of Spain’s election reveals the power of housing policy.In the Slate Plus episode: The Advent of the Adult Advent CalendarWant to hear that discussion and hear more Slate Money? Join Slate Plus to unlock weekly bonus episodes. Plus, you’ll access ad-free listening across all your favorite Slate podcasts. You can subscribe directly from the Slate Money show page on Apple Podcasts and Spotify. Or, visit slate.com/moneyplus to get access wherever you listen. Podcast production by Jessamine Molli and Cheyna Roth. Hosted on Acast. See acast.com/privacy for more information."
-    },
-    {
-      "id": "e88f43d7f0c1786d",
-      "title": "Remembering Michael Caine",
-      "show_name": "Fresh Air",
-      "network": "NPR",
-      "category": "Art",
-      "published_at": "2026-12-04T18:39:27Z",
-      "score": 0,
-      "link": "https://www.npr.org/2026/12/04/nx-s1-6064019/remembering-michael-caine",
-      "audio_url": "https://prfx.byspotify.com/e/play.podtrac.com/npr-381444908/npr.simplecastaudio.com/49850946-31c1-4953-8129-0d718420c400/episodes/a9634783-00f2-4fd2-a819-27d0f8eeb2ed/audio/128/default.mp3?awCollectionId=49850946-31c1-4953-8129-0d718420c400&awEpisodeId=a9634783-00f2-4fd2-a819-27d0f8eeb2ed&feed=jBsBZBHh&t=podcast&e=nx-s1-6064019&p=381444908&d=2706&size=43304420",
-      "audio_type": "audio/mpeg",
-      "show_image_url": "https://media.npr.org/assets/img/2022/09/23/fresh-air_tile_npr-network-01_sq-9b42f217746df08ce5a26c500024dd979ff94178.jpg?s=1400&c=66&f=jpg",
-      "description": "Beloved British actor Michael Caine died Tuesday at the age of 93. He made over 100 films and he won two Oscars, but he struggled for years onstage before he got his chance at movies. The 1966 film...",
-      "description_full": "Beloved British actor Michael Caine died Tuesday at the age of 93. He made over 100 films and he won two Oscars, but he struggled for years onstage before he got his chance at movies. The 1966 film Alfie helped launch his career. “I made as many films as possible, as fast as possible, in order to learn [how] to do it. I was suddenly a leading man, and I was fighting for my life.” His other films include Sleuth, The Italian Job, Hannah and Her Sisters, three Batman movies, The Muppet Christmas Carol, The Cider House Rules. “I always identified more with American movies and American actors, and in many cases I was right. They were of the same class as me,” he said. Caine spoke with Terry Gross in 1992 and Dave Davies in 2010. Subscribe to our free weekly newsletter Follow us on Instagram Subscribe to our YouTube channel Check out the Fresh Air ArchivesSee pcm.adswizz.com for information about our collection and use of personal data for sponsorship and to manage your podcast sponsorship preferences.NPR Privacy Policy"
-    },
-    {
-      "id": "5bbe7d327052ac4b",
-      "title": "Is America’s creative class shrinking?",
-      "show_name": "The Indicator from Planet Money",
-      "network": "NPR",
-      "category": "Finance/Economics",
-      "published_at": "2026-12-04T15:48:34Z",
-      "score": 0,
-      "link": "https://www.npr.org/2026/12/04/nx-s1-6064856/is-americas-creative-class-shrinking",
-      "audio_url": "https://prfx.byspotify.com/e/play.podtrac.com/npr-510325/npr.simplecastaudio.com/0a4e8d3b-fe23-4948-9e39-20fcf16f9331/episodes/f5eb4857-4c25-4dc6-8e06-036b7f25bde1/audio/128/default.mp3?awCollectionId=0a4e8d3b-fe23-4948-9e39-20fcf16f9331&awEpisodeId=f5eb4857-4c25-4dc6-8e06-036b7f25bde1&feed=IFy3imsg&t=podcast&e=nx-s1-6064856&p=510325&d=537&size=8601687",
-      "audio_type": "audio/mpeg",
-      "show_image_url": "https://media.npr.org/assets/img/2024/03/25/the-indicator_2024_sq-121249a297878ab2327b321c997ab870300ec659.jpg?s=1400&c=66&f=jpg",
-      "description": "Is the creative class in the U.S. shrinking? It’s not easy to find out. Today on the show: the art and science of measuring how cultural workers are faring amid disruptions like generative AI.Fact...",
-      "description_full": "Is the creative class in the U.S. shrinking? It’s not easy to find out. Today on the show: the art and science of measuring how cultural workers are faring amid disruptions like generative AI.Fact checking by Sierra Juarez.Your Next Listen –Caution: Men NOT at Work–Over 2,000 episodes in our archive on the NPR AppConnect with The Indicator from Planet Money–The Indicator newsletter — a weekly roundup of news, ideas and staff picks. –Instagram, TikTok and YouTube –Find the Planet Money book –Find the Planet Money game, Sell Me A Sasquatch, and other merch at the NPR Shop!Support public media with NPR+ and enjoy perks for over 25 podcasts like this one. This show’s perks include sponsor-free listening. Learn more at plus.npr.org.See pcm.adswizz.com for information about our collection and use of personal data for sponsorship and to manage your podcast sponsorship preferences.NPR Privacy Policy"
-    },
-    {
-      "id": "dc65ab858464c48c",
-      "title": "The Almost Perfect Match",
-      "show_name": "Radiolab",
-      "network": "WNYC Studios",
-      "category": "Science",
-      "published_at": "2026-12-04T15:00:00Z",
-      "score": 0,
-      "link": "https://www.radiolab.org",
-      "audio_url": "https://pscrb.fm/rss/p/mgln.ai/e/14/prfx.byspotify.com/e/dts.podtrac.com/pts/redirect.mp3/waaa.wnyc.org/758af4c0-a2c3-47ec-a2d8-05f41bfbde51/episodes/e82adf81-cf24-4640-ae3f-a8c0c8366c53/audio/128/default.mp3?aid=rss_feed&awCollectionId=758af4c0-a2c3-47ec-a2d8-05f41bfbde51&awEpisodeId=e82adf81-cf24-4640-ae3f-a8c0c8366c53&feed=EmVW7VGp",
-      "audio_type": "audio/mpeg",
-      "show_image_url": "https://image.simplecastcdn.com/images/2c9187d6-9dff-4257-bc55-469cf13afd48/60a2cfed-b8ca-460b-abb8-8ab0afb3fa8c/3000x3000/radiolab-showsquare-3000x3000.jpg?aid=rss_feed",
-      "description": "You can cut an organ out of one person and stitch it into another person. But that’s the easy part.",
-      "description_full": "You can cut an organ out of one person and stitch it into another person. But that’s the easy part."
     }
   ]
 }
