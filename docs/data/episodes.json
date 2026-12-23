@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-22T17:51:25.394463Z",
+  "generated_at": "2026-12-23T03:11:49.620218Z",
   "lookback_days": 7,
-  "episode_count": 87,
+  "episode_count": 85,
   "episodes": [
     {
       "id": "76e987766edbebfb",
@@ -139,6 +139,21 @@
       "description_full": "Not only is the Republicans’ willingness to protect Trump diminishing by the day, none of his aides apparently had the courage to tell him about the power of Congress to override his veto of the Epstein bill. POTUS is so used to a subservient House and Senate that he seems completely unprepared for what’s coming when Democrats take charge in just a couple of weeks. And Lutnick’s testimony Thursday shows that Congress is only getting started on its investigation into the coordination between the administration and Nvidia. Plus: Refusing to forgive Trumpworld true-believers, Marco and JD are screwed, and the Trump family’s crypto grift is collapsing. Also, Williams, a new Bulwark contributor, runs down some key legal details about the case against the agent who shot Alex Pretti. S.E. Cupp and Elliot Williams join Tim Millershow notes:\nS.E.'s piece, \"There Is No Forgiveness in Nature”\nJVL’s recent “Arrest Ice” piece\nCatherine’s “Receipts” interview with Ed Elson\nThe Post on the Commerce Dept fast-tracking Nvidia licenses\nGive someone a year of The Bulwark: http://thebulwark.com/gift\n\n\nThe ragin’ cajun—James Carville—will join us for Bulwark LIVE in Biloxi on Jan. 8 are on sale NOW. \n\n\nThe Bulwark store"
     },
     {
+      "id": "75f3fbc223b2e97c",
+      "title": "Who owns populism?",
+      "show_name": "The NPR Politics Podcast",
+      "network": "NPR",
+      "category": "Politics",
+      "published_at": "2026-12-22T20:00:01Z",
+      "score": 5,
+      "link": "https://www.npr.org/2026/12/22/nx-s1-6079974/who-owns-populism",
+      "audio_url": "https://prfx.byspotify.com/e/play.podtrac.com/npr-510310/npr.simplecastaudio.com/81c2d960-75d6-4dba-9f07-0bfade0db7ce/episodes/4121ca36-a780-4899-9735-985a3f99cc46/audio/128/default.mp3?awCollectionId=81c2d960-75d6-4dba-9f07-0bfade0db7ce&awEpisodeId=4121ca36-a780-4899-9735-985a3f99cc46&feed=iDPaKWvZ&t=podcast&e=nx-s1-6079974&p=510310&d=900&size=14401246",
+      "audio_type": "audio/mpeg",
+      "show_image_url": "https://media.npr.org/assets/img/2024/01/11/podcast-politics_2023_update1_sq-eaabdbd6adb312e163cb96909efd902cc2e9e004.jpg?s=1400&c=66&f=jpg",
+      "description": "Politicians from both sides of the aisle have incorporated populist rhetoric and policies in their campaign messaging throughout U.S. history. Can either party lay claim to being the party of...",
+      "description_full": "Politicians from both sides of the aisle have incorporated populist rhetoric and policies in their campaign messaging throughout U.S. history. Can either party lay claim to being the party of populism, though? How will populism continue to influence U.S. politics ahead of the 2028 elections?This episode: senior political correspondent Tamara Keith, congressional reporter Sam Gringlas, and senior national political correspondent Mara Liasson.This podcast was produced and edited by Casey Morell and Bria Suggs.Our executive producer is Muthoni Muturi.Support public media with NPR+ and enjoy perks for over 25 podcasts like this one. This show’s perks include bonus episodes and sponsor-free listening. Learn more at plus.npr.org.See pcm.adswizz.com for information about our collection and use of personal data for sponsorship and to manage your podcast sponsorship preferences.NPR Privacy Policy"
+    },
+    {
       "id": "fbe3e53155da030d",
       "title": "Mike Schur on the economics of TV comedy",
       "show_name": "The Indicator from Planet Money",
@@ -197,21 +212,6 @@
       "show_image_url": "https://media.npr.org/assets/img/2022/09/23/popculture-happyhour_tile_npr-network-01_sq-8f7dd7b8b06bf1f4d5c063f3752b7b60979624b4.jpg?s=1400&c=66&f=jpg",
       "description": "Timothée Chalamet and Zendaya reunite to close out the Dune trilogy – but does Dune: Part Three reach a satisfying ending? The story picks up nearly two decades after the events of the previous film...",
       "description_full": "Timothée Chalamet and Zendaya reunite to close out the Dune trilogy – but does Dune: Part Three reach a satisfying ending? The story picks up nearly two decades after the events of the previous film where Paul Atreides (Chalamet) has fully immersed himself as an all-powerful emperor facing the consequences of his choices. Directed by Denis Villeneuve, the film is full of rich visuals, intense action, interstellar intrigue, and moody performances. The movie also stars Robert Pattinson, Florence Pugh, Anya Taylor-Joy and Jason Momoa.Looking for more about the Dune movies? Check out these episodes:'Dune' is a rich, delicious desert'Dune: Part Two' is a grand spice-operaConnect with Pop Culture Happy Hour:Letterboxd / FacebookOur weekly newsletterSupport public media with NPR+ and enjoy perks for over 25 podcasts like this one. This show’s perks include bonus episodes and sponsor-free listening. Learn more at plus.npr.org.See pcm.adswizz.com for information about our collection and use of personal data for sponsorship and to manage your podcast sponsorship preferences.NPR Privacy Policy"
-    },
-    {
-      "id": "06ad5177308d94b0",
-      "title": "The future of the National Guard in Washington, D.C.",
-      "show_name": "The NPR Politics Podcast",
-      "network": "NPR",
-      "category": "Politics",
-      "published_at": "2026-12-15T21:12:10Z",
-      "score": 5,
-      "link": "https://www.npr.org/2026/12/15/nx-s1-6079710/the-future-of-the-national-guard-in-washington-d-c",
-      "audio_url": "https://prfx.byspotify.com/e/play.podtrac.com/npr-510310/npr.simplecastaudio.com/81c2d960-75d6-4dba-9f07-0bfade0db7ce/episodes/22bde84b-1a74-48c8-9c3f-0ef7f491e446/audio/128/default.mp3?awCollectionId=81c2d960-75d6-4dba-9f07-0bfade0db7ce&awEpisodeId=22bde84b-1a74-48c8-9c3f-0ef7f491e446&feed=iDPaKWvZ&t=podcast&e=nx-s1-6079710&p=510310&d=1110&size=17776266",
-      "audio_type": "audio/mpeg",
-      "show_image_url": "https://media.npr.org/assets/img/2024/01/11/podcast-politics_2023_update1_sq-eaabdbd6adb312e163cb96909efd902cc2e9e004.jpg?s=1400&c=66&f=jpg",
-      "description": "President Trump deployed the D.C. National Guard to the capital's streets in his first summer back in office, and a number of Republican-led states sent troops to support the mission. But, many of...",
-      "description_full": "President Trump deployed the D.C. National Guard to the capital's streets in his first summer back in office, and a number of Republican-led states sent troops to support the mission. But, many of those states will be run by Democrats in January, and we look at what impacts that, and a Democratic-led Congress, may have on the ongoing deployment.This episode: White House correspondent Danielle Kurtzleben, Pentagon correspondent Tom Bowman, and national correspondent Kat Lonsdorf.This podcast was produced and edited by Casey Morell and Bria Suggs.Our executive producer is Muthoni Muturi.Support public media with NPR+ and enjoy perks for over 25 podcasts like this one. This show’s perks include bonus episodes and sponsor-free listening. Learn more at plus.npr.org.See pcm.adswizz.com for information about our collection and use of personal data for sponsorship and to manage your podcast sponsorship preferences.NPR Privacy Policy"
     },
     {
       "id": "a1cae3c0fbfdfeb5",
@@ -332,6 +332,21 @@
       "show_image_url": "https://f.prxu.org/sidedoor/images/1684e3f4-5611-4205-ae31-dcebf6119b3a/SIDEDOOR_COVER_ART_PRX_1400x1400.png",
       "description": "When George Rarey was selected to train as a fighter pilot, he didn’t even know how to drive a car. He was a professional artist, newly in love, and living it up in New York City. But the United...",
       "description_full": "When George Rarey was selected to train as a fighter pilot, he didn’t even know how to drive a car. He was a professional artist, newly in love, and living it up in New York City. But the United States’ entry into World War II drew him out of that life and into an entirely new one. He took his sketchbooks with him to flight school and later to war, chronicling the antics of his squadron mates and recording daily life at the front. At the Smithsonian’s National Air and Space Museum, we look through Rarey’s drawings and the letters he sent home to his wife, Betty Lou, for an intimate portrait of war as he saw it and the life he couldn’t wait to get back to.Guests: Roger Connor, lead curator of the Jay I. Kislak World War II in the Air gallery at the Smithsonian’s National Air and Space Museum"
+    },
+    {
+      "id": "0d9e609ff123bfbb",
+      "title": "Ben Rhodes: Who Has Marco Rubio Not Betrayed?",
+      "show_name": "The Bulwark Daily",
+      "network": "The Bulwark",
+      "category": "Politics",
+      "published_at": "2026-12-22T20:01:31Z",
+      "score": 3,
+      "link": "https://audioboom.com/posts/8997574",
+      "audio_url": "https://clrtpod.com/m/pscrb.fm/rss/p/prfx.byspotify.com/e/dts.podtrac.com/redirect.mp3/audioboom.com/posts/8997574.mp3?modified=1797969805&sid=5114286&source=rss",
+      "audio_type": "audio/mpeg",
+      "show_image_url": "https://audioboom.com/i/43772354.jpg",
+      "description": "Rubio has trashed our relationships with countries all over the world, he’s screwing over Zelensky, and he’s in on the Venezuela grift. And his gaze may now be focused on regime change in Cuba—the...",
+      "description_full": "Rubio has trashed our relationships with countries all over the world, he’s screwing over Zelensky, and he’s in on the Venezuela grift. And his gaze may now be focused on regime change in Cuba—the one bit of business he hopes to tend to before leaving the administration. Meanwhile, Trump wants his own Washington Monument, Netanyahu is doing a January 6 in Israel, and the Iran war continues even if the administration pretends otherwise. Plus: Rhodes shares his vision of an anti-war Democratic Party and a Kennedy-era call to service to the country.Ben Rhodes joins Tim Miller.show notes:\nSubscribe to The Bulwark's YouTube \nPod Save the World’s YouTube\nTim and Sam’s ‘Take’ on Trump’s effort to acquire the Red Cross HQ’s building\nBen’s piece in Foreign Affairs, “After America Primacy”\nTom Cruise’s “seduce and destroy” scene from “Magnolia”\nThe book Ben referenced, “How to Lose a Country.”\nGive someone a year of The Bulwark: http://thebulwark.com/gift\n\n\nThe ragin’ cajun—James Carville—will join us for Bulwark LIVE in Biloxi on Jan. 8 are on sale NOW.\n\nThe Bulwark store"
     },
     {
       "id": "6ab1e681d8b554ce",
@@ -499,19 +514,19 @@
       "description_full": "Welcome to the fourth annual IBAMMYs Culture Awards, where we reflect and honor the best and worst cultural moments of the year.Brittany is joined by Sergio Martínez-Beltrán, NPR national correspondent, and Shar Jossell, culture critic and entertainment journalist. All three nominated a word of the year, villian of the year, and a 'Candle in the Dark' award - NPR's Culture Committee then voted on a winner. Today, we reveal the winners and losers of 2026 and run through the pop culture moments we want to remember, and maybe forget.Support public media with NPR+ and enjoy perks for over 25 podcasts like this one. This show’s perks include sponsor-free listening. Learn more at plus.npr.org.See pcm.adswizz.com for information about our collection and use of personal data for sponsorship and to manage your podcast sponsorship preferences.NPR Privacy Policy"
     },
     {
-      "id": "5bb843ea9ea10ad3",
-      "title": "Susan Glasser: The Grotesquery of Trump 2.0",
-      "show_name": "The Bulwark Daily",
-      "network": "The Bulwark",
-      "category": "Politics",
-      "published_at": "2026-12-15T19:39:39Z",
-      "score": 3,
-      "link": "https://audioboom.com/posts/8993551",
-      "audio_url": "https://clrtpod.com/m/pscrb.fm/rss/p/prfx.byspotify.com/e/dts.podtrac.com/redirect.mp3/audioboom.com/posts/8993551.mp3?modified=1797363674&sid=5114286&source=rss",
+      "id": "a4bd01b41c9cdb55",
+      "title": "Simon Rich wrote the ‘Artificial’ screenplay as a warning",
+      "show_name": "Fresh Air",
+      "network": "NPR",
+      "category": "Art",
+      "published_at": "2026-12-22T18:55:06Z",
+      "score": 2,
+      "link": "https://www.npr.org/2026/12/22/nx-s1-6087968/simon-rich-wrote-the-artificial-screenplay-as-a-warning",
+      "audio_url": "https://prfx.byspotify.com/e/play.podtrac.com/npr-381444908/npr.simplecastaudio.com/49850946-31c1-4953-8129-0d718420c400/episodes/d8a77aa8-518c-476c-97ad-873882301bdd/audio/128/default.mp3?awCollectionId=49850946-31c1-4953-8129-0d718420c400&awEpisodeId=d8a77aa8-518c-476c-97ad-873882301bdd&feed=jBsBZBHh&t=podcast&e=nx-s1-6087968&p=381444908&d=2681&size=42906919",
       "audio_type": "audio/mpeg",
-      "show_image_url": "https://audioboom.com/i/43772354.jpg",
-      "description": "Between the images of Russian war criminal Sergey Lavrov chuckling with Vance and Rubio—and Trump alternating between dozing off, dissing allies, and showing off his pay-to-play presidency—the...",
-      "description_full": "Between the images of Russian war criminal Sergey Lavrov chuckling with Vance and Rubio—and Trump alternating between dozing off, dissing allies, and showing off his pay-to-play presidency—the administration’s hosting of the G20 is serving up a national humiliation. Meanwhile, Iran is still able to inflict damage in the Strait of Hormuz despite the US’s naval blockade. Plus: Soulless Vance continues to practice making jokes, Comey notched one more win against POTUS’s revenge campaign, Trump’s disapproval rating is nearing 70%, and how did a Russia-connected official get a security clearance at the State Department?Susan Glasser joins Tim Miller.show notes:\nPhotos of Lavrov in a tux yucking it up at Mar-a-Lago\nTrump rambling about selling chips to China\nMichael Weiss’s Bulwark story on ex-State official Darren Beattie\nAxios on Vance’s charm offensive\nThe NYT on the escalating pressure on Cuba\nGive someone a year of The Bulwark: http://thebulwark.com/gift\n\n\nThe ragin’ cajun—James Carville—will join us for Bulwark LIVE in Biloxi on Jan. 8 are on sale NOW. \n\n\nThe Bulwark store"
+      "show_image_url": "https://media.npr.org/assets/img/2022/09/23/fresh-air_tile_npr-network-01_sq-9b42f217746df08ce5a26c500024dd979ff94178.jpg?s=1400&c=66&f=jpg",
+      "description": "Simon Rich was at a wedding when his friend, a scientist at OpenAI, took out his laptop and showed him what the technology could do. “Our reaction was the same as if you had a friend who worked at...",
+      "description_full": "Simon Rich was at a wedding when his friend, a scientist at OpenAI, took out his laptop and showed him what the technology could do. “Our reaction was the same as if you had a friend who worked at Area 51 and they whipped out a burlap sack and pulled out an alien,” he tells Fresh Air guest interviewer Sam Fragoso. Rich's new movie, Artificial, is about Sam Altman, the creation of OpenAI and the ongoing arms race toward artificial general intelligence. He says he wrote the film as a “last-ditch effort” to break through the public’s denial about AI. Rich has also written for SNL and The New Yorker.Later, critic David Bianculli shares his picks for best TV of the year. Sam Fragoso hosts the interview podcast Talk Easy Subscribe to our free weekly newsletter Follow us on Instagram Subscribe to our YouTube channelExplore the Fresh Air ArchivesSee pcm.adswizz.com for information about our collection and use of personal data for sponsorship and to manage your podcast sponsorship preferences.NPR Privacy Policy"
     },
     {
       "id": "8ac4d47480dec689",
@@ -1262,51 +1277,6 @@
       "show_image_url": "https://media.npr.org/assets/img/2024/03/25/the-indicator_2024_sq-121249a297878ab2327b321c997ab870300ec659.jpg?s=1400&c=66&f=jpg",
       "description": "It’s been a tumultuous month for Nvidia. In an embarrassing public hearing, Jensen Huang said the company would hire a Chief Compliance Officer. Today, we explain what a CCO does and if they could...",
       "description_full": "It’s been a tumultuous month for Nvidia. In an embarrassing public hearing, Jensen Huang said the company would hire a Chief Compliance Officer. Today, we explain what a CCO does and if they could even help Nvidia turn the ship around.You can see Matt Kelly’s most recent Nvidia compliance meme on his website.Fact checking by Sierra Juarez.Your Next Listen –Is Jensen Huang too big to fail?–Over 2,000 episodes in our archive on the NPR AppConnect with The Indicator from Planet Money–The Indicator newsletter — a weekly roundup of news, ideas and staff picks. –Instagram, TikTok and YouTube –Find the Planet Money book –Find the Planet Money game, Sell Me A Sasquatch, and other merch at the NPR Shop!Support public media by subscribing to NPR+ and enjoy perks for over 25 podcasts like this one. This show’s perks include sponsor-free listening. Learn more at plus.npr.org.See pcm.adswizz.com for information about our collection and use of personal data for sponsorship and to manage your podcast sponsorship preferences.NPR Privacy Policy"
-    },
-    {
-      "id": "8be7d6d817350ac5",
-      "title": "Is Screen Time as Poisonous as We Think? (Update)",
-      "show_name": "Freakonomics Radio",
-      "network": "Freakonomics Radio Network",
-      "category": "Finance/Economics",
-      "published_at": "2026-12-16T01:00:00Z",
-      "score": 0,
-      "link": "https://freakonomics.com",
-      "audio_url": "https://mgln.ai/e/2/pdst.fm/e/dts.podtrac.com/redirect.mp3/stitcher.simplecastaudio.com/2be48404-a43c-4fa8-a32c-760a3216272e/episodes/d1079f65-c26e-4f78-a178-a369b5e9787b/audio/128/default.mp3?aid=rss_feed&awCollectionId=2be48404-a43c-4fa8-a32c-760a3216272e&awEpisodeId=d1079f65-c26e-4f78-a178-a369b5e9787b&feed=Y8lFbOT4",
-      "audio_type": "audio/mpeg",
-      "show_image_url": "https://image.simplecastcdn.com/images/2be48404-a43c-4fa8-a32c-760a3216272e/fab1584e-8ea9-4efa-9650-5e595861b2cd/3000x3000/image.jpg?aid=rss_feed",
-      "description": "Young people have been reporting a sharp rise in anxiety and depression. This maps neatly onto the global rise of the smartphone. Some researchers are convinced that one is causing the other. But in...",
-      "description_full": "Young people have been reporting a sharp rise in anxiety and depression. This maps neatly onto the global rise of the smartphone. Some researchers are convinced that one is causing the other. But in this episode, first published in 2024, we ask: how strong is the evidence?"
-    },
-    {
-      "id": "723fdc99f2cc4983",
-      "title": "Terrestrials: The Dark",
-      "show_name": "Radiolab",
-      "network": "WNYC Studios",
-      "category": "Science",
-      "published_at": "2026-12-15T20:00:00Z",
-      "score": 0,
-      "link": "https://www.radiolab.org",
-      "audio_url": "https://pscrb.fm/rss/p/mgln.ai/e/14/prfx.byspotify.com/e/dts.podtrac.com/pts/redirect.mp3/waaa.wnyc.org/758af4c0-a2c3-47ec-a2d8-05f41bfbde51/episodes/2de97928-5970-4b74-8813-c6d07baf7385/audio/128/default.mp3?aid=rss_feed&awCollectionId=758af4c0-a2c3-47ec-a2d8-05f41bfbde51&awEpisodeId=2de97928-5970-4b74-8813-c6d07baf7385&feed=EmVW7VGp",
-      "audio_type": "audio/mpeg",
-      "show_image_url": "https://image.simplecastcdn.com/images/2c9187d6-9dff-4257-bc55-469cf13afd48/60a2cfed-b8ca-460b-abb8-8ab0afb3fa8c/3000x3000/radiolab-showsquare-3000x3000.jpg?aid=rss_feed",
-      "description": "Why have some of history’s brightest minds believed that darkness shouldn’t exist?",
-      "description_full": "Why have some of history’s brightest minds believed that darkness shouldn’t exist?"
-    },
-    {
-      "id": "ae0c3f40782c273e",
-      "title": "Inside the interrogation of Saddam Hussein",
-      "show_name": "Fresh Air",
-      "network": "NPR",
-      "category": "Art",
-      "published_at": "2026-12-15T18:33:07Z",
-      "score": 0,
-      "link": "https://www.npr.org/2026/12/15/nx-s1-6079990/inside-the-interrogation-of-saddam-hussein",
-      "audio_url": "https://prfx.byspotify.com/e/play.podtrac.com/npr-381444908/npr.simplecastaudio.com/49850946-31c1-4953-8129-0d718420c400/episodes/5f11b33c-87e0-4393-ab26-d79c2a33190d/audio/128/default.mp3?awCollectionId=49850946-31c1-4953-8129-0d718420c400&awEpisodeId=5f11b33c-87e0-4393-ab26-d79c2a33190d&feed=jBsBZBHh&t=podcast&e=nx-s1-6079990&p=381444908&d=2650&size=42415818",
-      "audio_type": "audio/mpeg",
-      "show_image_url": "https://media.npr.org/assets/img/2022/09/23/fresh-air_tile_npr-network-01_sq-9b42f217746df08ce5a26c500024dd979ff94178.jpg?s=1400&c=66&f=jpg",
-      "description": "FBI agent George Piro spent six months in Iraq interrogating Saddam Hussein. In a new memoir, he paints a portrait of a complicated man who wrote poetry and was afraid of flying — and also committed...",
-      "description_full": "FBI agent George Piro spent six months in Iraq interrogating Saddam Hussein. In a new memoir, he paints a portrait of a complicated man who wrote poetry and was afraid of flying — and also committed crimes against humanity. He spoke with Dave Davies about establishing a rapport with Saddam, building the report of his crimes, and why he didn't want to watch the dictator’s execution in 2006. Also, TV critic David Bianculli reviews Netflix’s Cunk on Cinema.Subscribe to our free weekly newsletter Follow us on Instagram Subscribe to our YouTube channel Explore the Fresh Air ArchivesSee pcm.adswizz.com for information about our collection and use of personal data for sponsorship and to manage your podcast sponsorship preferences.NPR Privacy Policy"
     }
   ]
 }
