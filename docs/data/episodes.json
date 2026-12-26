@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T02:49:45.763130Z",
+  "generated_at": "2026-12-26T16:46:45.461624Z",
   "lookback_days": 7,
   "episode_count": 75,
   "episodes": [
@@ -17,6 +17,21 @@
       "show_image_url": "https://media.npr.org/assets/img/2023/02/27/ibam_tile-2023_sq-7803f41ed0370749ef50b8afb21b3d35f64d3870.jpg?s=1400&c=66&f=jpg",
       "description": "NPR Music has shared its lists of the best songs and albums of 2026, but those recommendations only tell part of the musical story of this year. In this episode of the NPR+ podcast Over and Over, NPR...",
       "description_full": "NPR Music has shared its lists of the best songs and albums of 2026, but those recommendations only tell part of the musical story of this year. In this episode of the NPR+ podcast Over and Over, NPR Music editors Daoud Tyler-Ameen and Sheldon Pearce are joined by critic Ann Powers and reporter Isabella Gomez Sarmiento to unpack the events, controversies and trends that defined 2026.Looking for more 2026 lookbacks? check these out:The best movies and music of 2026The Best and Worst moments of 2026Support public media with NPR+ and enjoy perks for over 25 podcasts like this one. This show’s perks include sponsor-free listening. Learn more at plus.npr.org.See pcm.adswizz.com for information about our collection and use of personal data for sponsorship and to manage your podcast sponsorship preferences.NPR Privacy Policy"
+    },
+    {
+      "id": "8f9a1f5ad0417090",
+      "title": "The A.I. Trade-Off & Other 2026 Market Stories",
+      "show_name": "Slate Money",
+      "network": "Slate",
+      "category": "Finance/Economics",
+      "published_at": "2026-12-26T08:00:00Z",
+      "score": 10,
+      "link": "https://shows.acast.com/slate-money/episodes/6b2c24895b1d8a999439b723",
+      "audio_url": "https://sphinx.acast.com/p/open/s/695ead68a32e86d775858194/e/6b2c24895b1d8a999439b723/media.mp3",
+      "audio_type": "audio/mpeg",
+      "show_image_url": "https://assets.pippa.io/shows/695ead68a32e86d775858194/show-cover.jpg",
+      "description": "This week: War with Iran, the A.I. boom, and a strange year in the markets. It’s our special Boxing Day look back at 2026. Felix Salmon, Elizabeth Spiers, and Emily Peck are joined by Sam Ro of the...",
+      "description_full": "This week: War with Iran, the A.I. boom, and a strange year in the markets. It’s our special Boxing Day look back at 2026. Felix Salmon, Elizabeth Spiers, and Emily Peck are joined by Sam Ro of the markets newsletter TKer to talk through the biggest stories of the year, starting with the Iran war and why it didn’t cause the 1970s-style oil crisis so many people predicted. Then, they get into the A.I. boom that everyone seems to hate: Is it actually making companies more productive, and are those juicy profit margins all they appear to be? And finally, they look at how companies raised an unprecedented amount of money without tanking the markets, and what the fate of Kodak can tell us about today’s tech giants.In the Slate Plus episode: What on earth is a Chuddite?Want to hear that discussion and hear more Slate Money? Join Slate Plus to unlock weekly bonus episodes. Plus, you’ll access ad-free listening across all your favorite Slate podcasts. You can subscribe directly from the Slate Money show page on Apple Podcasts and Spotify. Or, visit slate.com/moneyplus to get access wherever you listen. Podcast production by Jessamine Molli and Cheyna Roth. Hosted on Acast. See acast.com/privacy for more information."
     },
     {
       "id": "3c229bf7b14eb9d8",
@@ -529,6 +544,21 @@
       "description_full": "In 2026, pop music proved once again that age is just a number. The year was dominated by standout pop divas over 30, from Madonna's incredible comeback with Confessions 2 to Tinashe—the pop star of the moment—delivering her acclaimed album Popstar to keep fans on the dance floor.This week, Brittany joined the live recording of Pop Pantheon with host DJ Louis XVI, including guests Bobby Finger and George Civeris, taking a dive deep into a detailed breakdown of their top five pop albums of 2026.Support public media with NPR+ and enjoy perks for over 25 podcasts like this one. This show’s perks include sponsor-free listening. Learn more at plus.npr.org.See pcm.adswizz.com for information about our collection and use of personal data for sponsorship and to manage your podcast sponsorship preferences.NPR Privacy Policy"
     },
     {
+      "id": "40bca488faf30245",
+      "title": "Best Of: Carrie Coon / Cécile McLorin Salvant",
+      "show_name": "Fresh Air",
+      "network": "NPR",
+      "category": "Art",
+      "published_at": "2026-12-26T10:00:00Z",
+      "score": 1,
+      "link": "https://www.npr.org/2026/12/26/nx-s1-6089093/best-of-carrie-coon-cecile-mclorin-salvant",
+      "audio_url": "https://prfx.byspotify.com/e/play.podtrac.com/npr-381444908/npr.simplecastaudio.com/49850946-31c1-4953-8129-0d718420c400/episodes/d42f5133-24b4-4555-b317-009b681fe57d/audio/128/default.mp3?awCollectionId=49850946-31c1-4953-8129-0d718420c400&awEpisodeId=d42f5133-24b4-4555-b317-009b681fe57d&feed=jBsBZBHh&t=podcast&e=nx-s1-6089093&p=381444908&d=2942&size=47073137",
+      "audio_type": "audio/mpeg",
+      "show_image_url": "https://media.npr.org/assets/img/2022/09/23/fresh-air_tile_npr-network-01_sq-9b42f217746df08ce5a26c500024dd979ff94178.jpg?s=1400&c=66&f=jpg",
+      "description": "Actor Carrie Coon talks about her role as Bertha in  HBO’s The Gilded Age, and the confines of being a woman in the 1800s. In her new film, The Liberation, she plays a Holocaust survivor who leaves...",
+      "description_full": "Actor Carrie Coon talks about her role as Bertha in  HBO’s The Gilded Age, and the confines of being a woman in the 1800s. In her new film, The Liberation, she plays a Holocaust survivor who leaves her family to join a women’s cult. And we hear from jazz vocalist Cécile McLorin Salvant. Her new Grammy-nominated album of ballads is called With Every Breath I Take. Also, critic David Bianculli, looks back at the year in television.See pcm.adswizz.com for information about our collection and use of personal data for sponsorship and to manage your podcast sponsorship preferences.NPR Privacy Policy"
+    },
+    {
       "id": "e34cdb4cad2fc1f4",
       "title": "Jill Scott loves being in her ‘auntie’ era",
       "show_name": "Fresh Air",
@@ -739,34 +769,19 @@
       "description_full": "Pew pew! That's the sound of a ray gun. That's ALSO the sound of a decades-long passion project finally coming to fruition! Join us this week as we discuss Brad Bird's latest, the retrofuturistic animated noir Ray Gunn, which landed on Netflix this weekend. We're getting into the state of Skydance animation, Bird's history with this project, Ray Gunn's sublime animated sequences, and its somewhat convoluted plot. We're also chatting about Mulan (again), our love of Tom Waits, and Griffin starts a not-at-all immediately dated discussion about James Gunn's DCU. So not immediately dated that we didn't have to record a disclaimer to insert into the episode.Read David’s article about Brad Bird.Read Ehrlich’s friggin’ sublime article.Listen to Slow Xmas 6Sign up for Check Book, the Blank Check newsletter featuring even more “real nerdy shit” to feed your pop culture obsession. Dossier excerpts, film biz AND burger reports, and even more exclusive content you won’t want to miss out on.Join our Patreon for franchise commentaries and bonus episodes.Follow us @blankcheckpod on Twitter, Instagram, Threads and Facebook!Buy some real nerdy merchConnect with other Blankies on our Reddit or DiscordFor anything else, check out BlankCheckPod.com Hosted on Acast. See acast.com/privacy for more information."
     },
     {
-      "id": "546033df7e35645c",
-      "title": "Best Of: Jesse Eisenberg / ‘Misty Green’ star Rosalind Eleazar",
-      "show_name": "Fresh Air",
-      "network": "NPR",
-      "category": "Art",
-      "published_at": "2026-12-19T10:00:00Z",
-      "score": 1,
-      "link": "https://www.npr.org/2026/12/19/nx-s1-6085231/best-of-jesse-eisenberg-misty-green-star-rosalind-eleazar",
-      "audio_url": "https://prfx.byspotify.com/e/play.podtrac.com/npr-381444908/npr.simplecastaudio.com/49850946-31c1-4953-8129-0d718420c400/episodes/3464ef9f-b442-4f9e-b966-74a0c4982bb9/audio/128/default.mp3?awCollectionId=49850946-31c1-4953-8129-0d718420c400&awEpisodeId=3464ef9f-b442-4f9e-b966-74a0c4982bb9&feed=jBsBZBHh&t=podcast&e=nx-s1-6085231&p=381444908&d=2930&size=46892578",
+      "id": "c468894e99aab313",
+      "title": "Lena Dunham Is Still Trying to Figure Out Why People Hated Her So Much [Re-Run]",
+      "show_name": "The Daily",
+      "network": "NY Times",
+      "category": "Politics",
+      "published_at": "2026-12-26T11:00:00Z",
+      "score": 0,
+      "link": "https://www.nytimes.com/the-daily",
+      "audio_url": "https://dts.podtrac.com/redirect.mp3/pdst.fm/e/pfx.vpixl.com/6qj4J/pscrb.fm/rss/p/tracking.swap.fm/track/4jdbJYYRKqK96EGqOzQb/nyt.simplecastaudio.com/03d8b493-87fc-4bd1-931f-8a8e9b945d8a/episodes/6aabd359-9414-4cf7-9846-7de81c78ebc6/audio/128/default.mp3?aid=rss_feed&awCollectionId=03d8b493-87fc-4bd1-931f-8a8e9b945d8a&awEpisodeId=6aabd359-9414-4cf7-9846-7de81c78ebc6&feed=Sl5CSM3S",
       "audio_type": "audio/mpeg",
-      "show_image_url": "https://media.npr.org/assets/img/2022/09/23/fresh-air_tile_npr-network-01_sq-9b42f217746df08ce5a26c500024dd979ff94178.jpg?s=1400&c=66&f=jpg",
-      "description": "Jesse Eisenberg’s new film, The Debut, is a satirical (and loving) tribute to musicals and community theater. The filmmaker/actor spoke with Terry Gross about how community theater saved him, and his...",
-      "description_full": "Jesse Eisenberg’s new film, The Debut, is a satirical (and loving) tribute to musicals and community theater. The filmmaker/actor spoke with Terry Gross about how community theater saved him, and his experience with depression and anxiety from a very young age. Also, we’ll hear from  Rosalind Eleazar, star of Chris Rock’s film, Misty Green, about an actress whose once-promising career in Hollywood has gone off the rails. Eleazer spoke with Fresh Air producer Ann Marie Baldonado. Ken Tucker reviews some new Christmas recordings.Subscribe to our free weekly newsletter Follow us on Instagram Subscribe to our YouTube channel Explore the Fresh Air ArchivesSee pcm.adswizz.com for information about our collection and use of personal data for sponsorship and to manage your podcast sponsorship preferences.NPR Privacy Policy"
-    },
-    {
-      "id": "a91178acf7516ff0",
-      "title": "Can’t Fight the FYP",
-      "show_name": "Slate Money",
-      "network": "Slate",
-      "category": "Finance/Economics",
-      "published_at": "2026-12-19T08:00:00Z",
-      "score": 1,
-      "link": "https://shows.acast.com/slate-money/episodes/6b25b462854d3b9f34971982",
-      "audio_url": "https://sphinx.acast.com/p/open/s/695ead68a32e86d775858194/e/6b25b462854d3b9f34971982/media.mp3",
-      "audio_type": "audio/mpeg",
-      "show_image_url": "https://assets.pippa.io/shows/695ead68a32e86d775858194/show-cover.jpg",
-      "description": "This week: In an attempt to reclaim our collective time wasted by the FYP, the EU has slapped Tiktok with a $2 billion fine for its addictive features. Felix Salmon, Elizabeth Spiers, and Emily Peck...",
-      "description_full": "This week: In an attempt to reclaim our collective time wasted by the FYP, the EU has slapped Tiktok with a $2 billion fine for its addictive features. Felix Salmon, Elizabeth Spiers, and Emily Peck discuss how this measure stacks up to similar stabs at regulating tech and whether it will change anything. Then, the hosts discuss Christine Lagarde’s replacement as the leader of European Central Bank, Pablo Hernández de Cos. And finally, they dig into the viral article from The Atlantic, Everyone Needs a Wife, and what it says about domestic labor in today’s economy. In the Slate Plus episode: The $20,000 tuna holiday party. Want to hear that discussion and hear more Slate Money? Join Slate Plus to unlock weekly bonus episodes. Plus, you’ll access ad-free listening across all your favorite Slate podcasts. You can subscribe directly from the Slate Money show page on Apple Podcasts and Spotify. Or, visit slate.com/moneyplus to get access wherever you listen. Podcast production by Jessamine Molli and Cheyna Roth. Hosted on Acast. See acast.com/privacy for more information."
+      "show_image_url": "https://image.simplecastcdn.com/images/7f2f4c05-9c2f-4deb-82b7-b538062bc22d/73549bf1-94b3-40ff-8aeb-b4054848ec1b/3000x3000/the-daily-album-art-original.jpg?aid=rss_feed",
+      "description": "As we wind down the year, we're sharing one of our favorites from 2026: David's conversation with Lena Dunham. This episode originally published on April 11, 2026. Since it aired, Dunham announced...",
+      "description_full": "As we wind down the year, we're sharing one of our favorites from 2026: David's conversation with Lena Dunham. This episode originally published on April 11, 2026. Since it aired, Dunham announced that her hit HBO series \"Girls\" would return for a five-episode run."
     },
     {
       "id": "81c986c46eaed6bf",
@@ -1112,21 +1127,6 @@
       "show_image_url": "https://image.simplecastcdn.com/images/7f2f4c05-9c2f-4deb-82b7-b538062bc22d/73549bf1-94b3-40ff-8aeb-b4054848ec1b/3000x3000/the-daily-album-art-original.jpg?aid=rss_feed",
       "description": "This year, Melissa Kirsch, a writer at large for The Times, brought readers The Good List, a weekly newsletter of ideas, inspiration, artifacts, rituals and provocations that are, well,...",
       "description_full": "This year, Melissa Kirsch, a writer at large for The Times, brought readers The Good List, a weekly newsletter of ideas, inspiration, artifacts, rituals and provocations that are, well, good.\n\nKirsch’s mission is to “undertake the pursuit of joy with sincerity — not without discernment, but with a discerning curiosity.”\n\nOn today’s episode of “The Sunday Daily,” Kirsch talks with host Michael Barbaro about the wisdom she’s gleaned in pursuit of learning more ways to live a meaningful life. Plus, readers share their ideas and stories about the small changes that invited more joy (and dancing) into their lives."
-    },
-    {
-      "id": "6aacc75e06fc2086",
-      "title": "Andrew Garfield Feels It All. Including in This Interview.",
-      "show_name": "The Daily",
-      "network": "NY Times",
-      "category": "Politics",
-      "published_at": "2026-12-19T11:00:00Z",
-      "score": 0,
-      "link": "https://www.nytimes.com/the-daily",
-      "audio_url": "https://dts.podtrac.com/redirect.mp3/pdst.fm/e/pfx.vpixl.com/6qj4J/pscrb.fm/rss/p/tracking.swap.fm/track/4jdbJYYRKqK96EGqOzQb/nyt.simplecastaudio.com/03d8b493-87fc-4bd1-931f-8a8e9b945d8a/episodes/bf54f59a-d80f-465a-88ca-474a8dd1e040/audio/128/default.mp3?aid=rss_feed&awCollectionId=03d8b493-87fc-4bd1-931f-8a8e9b945d8a&awEpisodeId=bf54f59a-d80f-465a-88ca-474a8dd1e040&feed=Sl5CSM3S",
-      "audio_type": "audio/mpeg",
-      "show_image_url": "https://image.simplecastcdn.com/images/7f2f4c05-9c2f-4deb-82b7-b538062bc22d/73549bf1-94b3-40ff-8aeb-b4054848ec1b/3000x3000/the-daily-album-art-original.jpg?aid=rss_feed",
-      "description": "The actor, who plays Sam Altman in his latest movie, is flooded with gratitude, disgusted and overwhelmed.",
-      "description_full": "The actor, who plays Sam Altman in his latest movie, is flooded with gratitude, disgusted and overwhelmed."
     }
   ]
 }
