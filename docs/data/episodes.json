@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-28T21:22:51.462094Z",
+  "generated_at": "2026-12-29T04:35:21.414658Z",
   "lookback_days": 7,
-  "episode_count": 71,
+  "episode_count": 73,
   "episodes": [
     {
       "id": "1a491dcf35b12623",
@@ -529,6 +529,21 @@
       "description_full": "Can literature change your life? It did for Reginald Dwayne Betts. At 16 he was incarcerated for an armed carjacking and was sentenced to 9 years in prison. This experience inspired him to create Freedom Reads, an organization that brings books into prisons, and Freedom Libraries which builds physical libraries in prison. Today, Dwayne joins the show to talk about how literature has informed his life’s work and what it means to finally find what you chase. Support public media with NPR+ and enjoy perks for over 25 podcasts like this one. This show’s perks include sponsor-free listening. Learn more at plus.npr.org.See pcm.adswizz.com for information about our collection and use of personal data for sponsorship and to manage your podcast sponsorship preferences.NPR Privacy Policy"
     },
     {
+      "id": "e4a1348a52286871",
+      "title": "‘Weekend at Bernie’s’ With Bill Simmons and Kyle Brandt",
+      "show_name": "The Rewatchables",
+      "network": "The Ringer",
+      "category": "Entertainment",
+      "published_at": "2026-12-29T02:00:00Z",
+      "score": 1,
+      "link": "https://feeds.megaphone.fm/the-rewatchables",
+      "audio_url": "https://traffic.megaphone.fm/GLT7189602106.mp3",
+      "audio_type": "audio/mpeg",
+      "show_image_url": "https://megaphone-images.spotifycdn.com/podcasts/2f4ea2e6-7830-11ea-b53f-5b033f3a61e7/image/7771f77f8f2f5071f09ba8b0a082a2e2.jpg?max-w=3000&max-h=3000&fit=crop&auto=format,compress",
+      "description": "Bill and Kyle take the Porsche golf cart down to Hampton Island to party with Bernie and the gang in the 1989 comedy ‘Weekend at Bernie’s’, starring Andrew McCarthy, Jonathan Silverman, and Terry...",
+      "description_full": "Bill and Kyle take the Porsche golf cart down to Hampton Island to party with Bernie and the gang in the 1989 comedy ‘Weekend at Bernie’s’, starring Andrew McCarthy, Jonathan Silverman, and Terry Kiser.\n\n\n\nProducers: Craig Horlbeck, Chia Hao Tat, Eduardo Ocampo, and Matt Pevic\nLearn more about your ad choices. Visit podcastchoices.com/adchoices"
+    },
+    {
       "id": "9f330cc2f6aa06cb",
       "title": "Murray Hill on queer cabarets and becoming what he didn’t see",
       "show_name": "Fresh Air",
@@ -707,6 +722,21 @@
       "show_image_url": "https://media.npr.org/assets/img/2022/09/23/bullseye_tile_npr-network-01-3-_sq-d7439a8f46d4f8a6da9e93eb8b17acfc57091335.jpg?s=1400&c=66&f=jpg",
       "description": "Can you believe it’s been another 12 months? With 2026 almost done, the Bullseye team is bringing you a very special episode: the best in this year’s stand up comedy albums.See pcm.adswizz.com for...",
       "description_full": "Can you believe it’s been another 12 months? With 2026 almost done, the Bullseye team is bringing you a very special episode: the best in this year’s stand up comedy albums.See pcm.adswizz.com for information about our collection and use of personal data for sponsorship and to manage your podcast sponsorship preferences.NPR Privacy Policy"
+    },
+    {
+      "id": "a18d5c5914421343",
+      "title": "Breaking: Trump Attacks Cuba",
+      "show_name": "Pod Save America",
+      "network": "Crooked Media",
+      "category": "Politics",
+      "published_at": "2026-12-28T23:00:00Z",
+      "score": 0,
+      "link": "https://audioboom.com/posts/8999218",
+      "audio_url": "https://clrtpod.com/m/pscrb.fm/rss/p/mgln.ai/e/284/arttrk.com/p/CRMDA/dts.podtrac.com/redirect.mp3/audioboom.com/posts/8999218.mp3?modified=1798498019&sid=5166624&source=rss",
+      "audio_type": "audio/mpeg",
+      "show_image_url": "https://audioboom.com/i/43405962.jpg",
+      "description": "On Sunday night, Donald Trump ordered a military strike on what he claimed were drone-manufacturing sites in Havana. Tommy and Ben break down what we know about the attack, what Trump and Marco...",
+      "description_full": "On Sunday night, Donald Trump ordered a military strike on what he claimed were drone-manufacturing sites in Havana. Tommy and Ben break down what we know about the attack, what Trump and Marco Rubio’s goals are, what the strike means for Rubio and JD Vance’s political prospects, and how Democrats should respond.Hate listening to ads? Become a Friends of the Pod subscriber for ad-free episodes of Pod Save America, Pod Save the World, Lovett or Leave It, Runaway Country, Offline with Jon Favreau, and more—plus exclusive content, including bonus episodes of Pod Save America. Subscribe now at crooked.com/friends, on Apple Podcasts, or through the Pod Save America YouTube channel.You can request a transcript by emailing transcripts@crooked.com. Include the podcast name, episode title, and air date. Please allow 48 hours for delivery."
     },
     {
       "id": "afb71c44c08fd7c9",
